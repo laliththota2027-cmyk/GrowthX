@@ -4,24 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lalith Thota · Hire fast. Hold the bar.</title>
-<meta name="description" content="Lalith Thota, candidate for People Lead at GrowthX. 20+ roles closed from sourcing to offer, three years of people operations at PepsiCo's GCC, and tools shipped with AI.">
-<meta name="theme-color" content="#F8F6F1">
+<meta name="description" content="Lalith Thota, candidate for People Lead at GrowthX. Nearly three years of people operations at PepsiCo's GCC, 20+ roles closed from sourcing to offer, and tools shipped with AI.">
+<meta name="theme-color" content="#0A0C11">
 <meta property="og:title" content="Lalith Thota · Hire fast. Hold the bar.">
-<meta property="og:description" content="Run GrowthX's hiring loop on me: screen, scorecard, work sample, interview, first year.">
+<meta property="og:description" content="PepsiCo GCC people operations, run on GrowthX's hiring loop: screen, scorecard, work sample, interview, first year.">
 <meta property="og:image" content="https://laliththota2027-cmyk.github.io/GrowthX/assets/lalith.jpg">
 <meta property="og:url" content="https://laliththota2027-cmyk.github.io/GrowthX/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F8F6F1; --card:#FFFFFF; --ink:#101216; --ink2:#363A42; --mute:#6A6F78; --line:#E6E1D7; --line2:#D9D3C7;
-  --blue:#2D5BFF; --blue-ink:#1C3FD0; --blue-soft:#EAF0FF;
-  --green:#0E7A54; --green-soft:#E3F3EB; --amber:#985A00; --amber-soft:#FBEFD9; --grey-soft:#EFEDE8;
-  --term:#0D1015; --term2:#151A21; --term-line:#252C36; --t-ink:#D7DCE3; --t-dim:#7D8693; --t-green:#4ADE80; --t-blue:#7AA2FF; --t-amber:#F5B544; --t-red:#FF7A7A;
+  --paper:#F7F4EE; --card:#FFFFFF; --ink:#0B0D12; --ink2:#343842; --mute:#666B75; --line:#E4DED3; --line2:#D6CFC2;
+  --blue:#2D5BFF; --blue-ink:#1B3CCB; --blue-soft:#E8EEFF; --blue-lite:#9DB6FF;
+  --lime:#D7FF5A; --coral:#FF6B4A; --violet:#8B7BFF;
+  --green:#0E7A54; --green-soft:#E1F3EA; --amber:#985A00; --amber-soft:#FCEFD6; --grey-soft:#EEEBE5;
+  --night:#0A0C11; --night2:#12151D; --night3:#1A1F2A; --nline:#262C38;
+  --term:#0B0E13; --term2:#141921; --term-line:#252C36; --t-ink:#D7DCE3; --t-dim:#7D8693; --t-green:#4ADE80; --t-blue:#8AA8FF; --t-amber:#F5B544; --t-red:#FF7A7A;
   --serif:"Instrument Serif", Georgia, serif; --sans:Inter, system-ui, -apple-system, sans-serif; --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
-  --ease:cubic-bezier(.2,.7,.2,1); --r:18px; --wrap:1180px;
+  --ease:cubic-bezier(.2,.7,.2,1); --r:20px; --wrap:1200px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth; scroll-padding-top:120px}
@@ -32,77 +34,108 @@ a{color:inherit}
 .wrap{max-width:var(--wrap); margin:0 auto; padding:0 28px}
 .skip{position:absolute; left:-999px; top:8px; background:var(--ink); color:#fff; padding:8px 14px; border-radius:8px; z-index:99}
 .skip:focus{left:12px}
-b.org{font-weight:600; color:var(--ink); background:linear-gradient(transparent 62%, var(--blue-soft) 62%); padding:0 1px}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0)}
+b.org{font-weight:650; color:inherit; background:linear-gradient(transparent 64%, rgba(45,91,255,.18) 64%); padding:0 1px}
+.dark b.org, .hero b.org{background:linear-gradient(transparent 64%, rgba(45,91,255,.55) 64%)}
 
-/* ---------- top bar + pipeline rail ---------- */
-.top{position:sticky; top:0; z-index:40; background:rgba(248,246,241,.92); border-bottom:1px solid var(--line)}
-@supports (backdrop-filter:blur(8px)){.top{backdrop-filter:saturate(1.4) blur(10px); background:rgba(248,246,241,.78)}}
+/* ---------- top bar + rail ---------- */
+.top{position:sticky; top:0; z-index:40; background:rgba(10,12,17,.86); color:#fff; border-bottom:1px solid var(--nline)}
+@supports (backdrop-filter:blur(8px)){.top{backdrop-filter:saturate(1.3) blur(12px); background:rgba(10,12,17,.72)}}
 .bar{display:flex; align-items:center; gap:18px; height:62px}
-.mark{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:600; letter-spacing:-.01em}
-.mark img{width:32px; height:32px; border-radius:50%; object-fit:cover}
-.status{font:500 12px/1 var(--mono); color:var(--mute); display:flex; align-items:center; gap:8px; white-space:nowrap}
-.status i{width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px var(--green-soft)}
+.mark{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; letter-spacing:-.01em}
+.mark img{width:32px; height:32px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 2px var(--blue)}
+.status{font:500 12px/1 var(--mono); color:#A3AAB6; display:flex; align-items:center; gap:8px; white-space:nowrap}
+.status i{width:7px; height:7px; border-radius:50%; background:var(--lime); box-shadow:0 0 0 4px rgba(215,255,90,.15)}
 .bar .sp{flex:1}
-.pill{appearance:none; border:1px solid var(--line2); background:var(--card); color:var(--ink); font:600 13px/1 var(--sans); padding:10px 14px; border-radius:999px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:8px; transition:border-color .2s, background .2s}
-.pill:hover{border-color:var(--ink)}
-.pill[aria-pressed="true"]{background:var(--ink); color:#fff; border-color:var(--ink)}
-.pill.solid{background:var(--ink); color:#fff; border-color:var(--ink)}
-.pill.solid:hover{background:var(--blue); border-color:var(--blue)}
-.rail{border-top:1px solid var(--line); overflow-x:auto; scrollbar-width:none}
+.pill{appearance:none; border:1px solid #3A4150; background:transparent; color:#fff; font:600 13px/1 var(--sans); padding:10px 14px; border-radius:999px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:8px; transition:border-color .2s, background .2s, color .2s}
+.pill:hover{border-color:#fff}
+.pill[aria-pressed="true"]{background:#fff; color:var(--ink); border-color:#fff}
+.pill.solid{background:var(--lime); color:var(--ink); border-color:var(--lime)}
+.pill.solid:hover{background:#fff; border-color:#fff}
+.rail{border-top:1px solid var(--nline); overflow-x:auto; scrollbar-width:none; position:relative}
 .rail::-webkit-scrollbar{display:none}
-.rail ol{list-style:none; margin:0 auto; padding:0 28px; display:flex; max-width:var(--wrap); position:relative}
+.rail ol{list-style:none; margin:0 auto; padding:0 28px; display:flex; max-width:var(--wrap)}
 .rail li{flex:1; min-width:max-content}
-.rail a{display:flex; align-items:center; gap:8px; padding:11px 14px 11px 0; text-decoration:none; font:500 12px/1 var(--mono); color:var(--mute); white-space:nowrap; position:relative}
-.rail a::before{content:""; width:9px; height:9px; border-radius:50%; border:1.5px solid var(--line2); background:var(--paper); flex:none; transition:all .3s var(--ease)}
-.rail a.done{color:var(--ink2)} .rail a.done::before{background:var(--ink); border-color:var(--ink)}
-.rail a.on{color:var(--blue-ink); font-weight:700} .rail a.on::before{background:var(--blue); border-color:var(--blue); box-shadow:0 0 0 4px var(--blue-soft)}
-.rail .prog{position:absolute; left:0; bottom:0; height:2px; background:var(--blue); width:0; transition:width .15s linear}
+.rail a{display:flex; align-items:center; gap:8px; padding:11px 14px 11px 0; text-decoration:none; font:500 12px/1 var(--mono); color:#7E8592; white-space:nowrap}
+.rail a::before{content:""; width:9px; height:9px; border-radius:50%; border:1.5px solid #4A5160; flex:none; transition:all .3s var(--ease)}
+.rail a.done{color:#C9CED6} .rail a.done::before{background:#C9CED6; border-color:#C9CED6}
+.rail a.on{color:var(--lime); font-weight:700} .rail a.on::before{background:var(--lime); border-color:var(--lime); box-shadow:0 0 0 4px rgba(215,255,90,.18)}
+.rail .prog{position:absolute; left:0; bottom:0; height:2px; background:linear-gradient(90deg,var(--blue),var(--lime)); width:0}
 
 /* ---------- shared ---------- */
-section{padding:112px 0; position:relative}
-.stage{display:inline-flex; align-items:center; gap:10px; font:600 12px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--blue-ink); margin-bottom:22px}
+section{padding:120px 0; position:relative}
+.stage{display:inline-flex; align-items:center; gap:10px; font:600 12px/1 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--blue-ink); margin-bottom:22px}
 .stage b{display:inline-grid; place-items:center; min-width:30px; height:22px; padding:0 7px; border-radius:6px; background:var(--blue); color:#fff; font-weight:700}
+.dark .stage{color:var(--lime)} .dark .stage b{background:var(--lime); color:var(--ink)}
+.blue .stage{color:#fff} .blue .stage b{background:#fff; color:var(--blue-ink)}
 h1,h2,h3{margin:0; font-weight:400; letter-spacing:-.02em}
-h2{font:400 clamp(40px,5.4vw,68px)/1.02 var(--serif); max-width:17ch}
+h2{font:400 clamp(44px,6vw,80px)/.98 var(--serif); max-width:16ch}
 h2 em, h1 em{font-style:italic; color:var(--blue)}
-.lede{font-size:18px; color:var(--ink2); max-width:60ch; margin:20px 0 0}
+.dark h2 em{color:var(--blue-lite)} .blue h2 em{color:var(--lime)}
+.lede{font-size:18.5px; color:var(--ink2); max-width:62ch; margin:22px 0 0}
+.dark .lede{color:#B6BCC7} .blue .lede{color:#DCE4FF}
 .note{font:500 12px/1.5 var(--mono); color:var(--mute)}
-.chip{display:inline-flex; align-items:center; gap:6px; font:600 11px/1 var(--mono); letter-spacing:.04em; text-transform:uppercase; padding:6px 9px; border-radius:999px; white-space:nowrap}
+.dark .note{color:#8C939E}
+.chip{display:inline-flex; align-items:center; gap:6px; font:700 10.5px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; padding:6px 9px; border-radius:999px; white-space:nowrap}
 .chip.g{background:var(--green-soft); color:var(--green)} .chip.a{background:var(--amber-soft); color:var(--amber)} .chip.b{background:var(--blue-soft); color:var(--blue-ink)} .chip.n{background:var(--grey-soft); color:var(--ink2)}
 .card{background:var(--card); border:1px solid var(--line); border-radius:var(--r)}
-.rv{opacity:0; transform:translateY(22px); transition:opacity .8s var(--ease), transform .8s var(--ease)}
+.rv{opacity:0; transform:translateY(26px); transition:opacity .9s var(--ease), transform .9s var(--ease)}
 .rv.in{opacity:1; transform:none}
 ul.pts{margin:0; padding:0; list-style:none}
 ul.pts li{position:relative; padding-left:18px; margin:6px 0}
-ul.pts li::before{content:""; position:absolute; left:2px; top:.72em; width:7px; height:1.5px; background:var(--blue)}
+ul.pts li::before{content:""; position:absolute; left:2px; top:.72em; width:7px; height:2px; border-radius:2px; background:var(--blue)}
+.dark{background:var(--night); color:#EEF0F4}
+.blue{background:radial-gradient(1200px 600px at 85% 0%, #4C74FF 0%, transparent 60%), linear-gradient(160deg,#2D5BFF 0%,#1A37C4 100%); color:#fff}
+.grain::after{content:""; position:absolute; inset:0; pointer-events:none; opacity:.35; mix-blend-mode:overlay; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
 
 /* ---------- hero ---------- */
-.hero{padding:78px 0 90px; overflow:hidden}
-.hero::before{content:""; position:absolute; inset:-20% -10% auto auto; width:900px; height:700px; background:radial-gradient(closest-side, rgba(45,91,255,.13), transparent 70%); pointer-events:none}
-.hero::after{content:""; position:absolute; left:-200px; top:200px; width:700px; height:600px; background:radial-gradient(closest-side, rgba(255,170,120,.16), transparent 70%); pointer-events:none}
-.hero .wrap{display:grid; grid-template-columns:1.02fr 1fr; gap:56px; align-items:center; position:relative; z-index:1}
-.kicker{display:inline-flex; align-items:center; gap:8px; font:500 13px/1 var(--sans); padding:8px 12px 8px 10px; border:1px solid var(--line2); border-radius:999px; background:var(--card)}
-.kicker i{width:7px; height:7px; border-radius:50%; background:var(--blue)}
-h1{font:400 clamp(58px,8.4vw,118px)/.92 var(--serif); margin:26px 0 0; letter-spacing:-.03em}
+.hero{padding:84px 0 96px; overflow:hidden; background:var(--night); color:#fff}
+.hero .glow{position:absolute; inset:0; pointer-events:none; background:
+  radial-gradient(700px 520px at 82% 18%, rgba(45,91,255,.42), transparent 65%),
+  radial-gradient(520px 420px at 8% 90%, rgba(139,123,255,.25), transparent 65%),
+  radial-gradient(380px 300px at 55% 100%, rgba(215,255,90,.08), transparent 70%)}
+.hero .gridlines{position:absolute; inset:0; pointer-events:none; opacity:.5; background-image:linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size:64px 64px; mask-image:radial-gradient(ellipse at 60% 30%, #000 20%, transparent 75%); -webkit-mask-image:radial-gradient(ellipse at 60% 30%, #000 20%, transparent 75%)}
+.hero .wrap{display:grid; grid-template-columns:1.08fr .92fr; gap:56px; align-items:start; position:relative; z-index:1}
+.hero .wrap > div{min-width:0}
+.kicker{display:inline-flex; align-items:center; gap:8px; font:500 13px/1 var(--sans); padding:8px 12px 8px 10px; border:1px solid #2F3644; border-radius:999px; background:rgba(255,255,255,.04); color:#D9DEE6}
+.kicker i{width:7px; height:7px; border-radius:50%; background:var(--lime)}
+h1{font:400 clamp(60px,8.2vw,124px)/.9 var(--serif); margin:24px 0 0; letter-spacing:-.035em}
 h1 span{display:block}
-.hero p.sub{font-size:19px; color:var(--ink2); max-width:34em; margin:26px 0 0}
-.proofs{display:grid; grid-template-columns:1fr 1fr; gap:10px 22px; margin:26px 0 0; padding:0; list-style:none; max-width:560px}
-.proofs li{font-size:14.5px; color:var(--ink2); border-top:1px solid var(--line2); padding-top:10px}
-.proofs b{display:block; font:400 30px/1.05 var(--serif); color:var(--ink); letter-spacing:-.01em}
-.ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:32px}
-.btn{display:inline-flex; align-items:center; gap:10px; padding:15px 22px; border-radius:12px; font:600 15px/1 var(--sans); text-decoration:none; border:1px solid var(--ink); cursor:pointer; transition:transform .25s var(--ease), background .2s, color .2s}
-.btn.p{background:var(--blue); border-color:var(--blue); color:#fff; box-shadow:0 8px 24px -10px rgba(45,91,255,.7)}
-.btn.p:hover{background:var(--blue-ink); transform:translateY(-2px)}
+h1 em{color:var(--blue-lite)}
+.hero p.sub{font-size:19px; color:#C3C9D3; max-width:33em; margin:24px 0 0}
+.hero p.sub strong{color:#fff; font-weight:650}
+.gcc{margin-top:30px; border:1px solid #2A3140; border-radius:22px; background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); padding:20px 22px 22px; position:relative; overflow:hidden}
+.gcc::before{content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:linear-gradient(var(--blue),var(--lime))}
+.gcc-h{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 14px; align-items:baseline}
+.gcc-h b{font:700 15px/1.3 var(--sans); letter-spacing:-.005em}
+.gcc-h span{font:500 11.5px/1 var(--mono); color:#9AA1AD}
+.ladder{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:10px 0 0; font:600 11px/1 var(--mono)}
+.ladder span{padding:6px 9px; border-radius:999px; border:1px solid #343B4A; color:#AEB5C0}
+.ladder span.now{background:var(--blue); border-color:var(--blue); color:#fff}
+.ladder i{color:#5A6170; font-style:normal}
+.ladder .star{margin-left:auto; background:rgba(215,255,90,.12); border-color:rgba(215,255,90,.35); color:var(--lime)}
+.gcc-m{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px}
+.gcc-m div{border-top:1px solid #2F3644; padding-top:10px}
+.gcc-m b{display:block; font:400 34px/1 var(--serif); color:#fff}
+.gcc-m span{display:block; font-size:12.5px; line-height:1.35; color:#A9B0BC; margin-top:5px}
+.ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:30px}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:15px 22px; border-radius:14px; font:650 15px/1 var(--sans); text-decoration:none; border:1px solid var(--ink); cursor:pointer; transition:transform .25s var(--ease), background .2s, color .2s, box-shadow .25s}
+.btn.p{background:var(--blue); border-color:var(--blue); color:#fff; box-shadow:0 10px 30px -10px rgba(45,91,255,.85)}
+.btn.p:hover{background:#4A72FF; transform:translateY(-2px)}
+.btn.l{background:var(--lime); border-color:var(--lime); color:var(--ink)}
+.btn.l:hover{transform:translateY(-2px); box-shadow:0 10px 30px -12px rgba(215,255,90,.7)}
 .btn.g{background:transparent; color:var(--ink)}
 .btn.g:hover{background:var(--ink); color:#fff}
+.btn.gd{background:transparent; color:#fff; border-color:#3A4150}
+.btn.gd:hover{border-color:#fff}
 
 /* terminal */
-.term{background:var(--term); color:var(--t-ink); border-radius:16px; border:1px solid #000; box-shadow:0 40px 80px -30px rgba(16,18,22,.45), 0 0 0 1px rgba(255,255,255,.04) inset; overflow:hidden; font:13px/1.7 var(--mono); position:relative}
+.term{background:var(--term); color:var(--t-ink); border-radius:18px; border:1px solid #2A3140; box-shadow:0 50px 90px -30px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.03) inset, 0 0 80px -20px rgba(45,91,255,.35); overflow:hidden; font:13px/1.7 var(--mono); position:relative}
 .term-h{display:flex; align-items:center; gap:7px; padding:12px 14px; background:var(--term2); border-bottom:1px solid var(--term-line)}
-.term-h i{width:11px; height:11px; border-radius:50%; background:#3A4250}
+.term-h i{width:11px; height:11px; border-radius:50%}
 .term-h i:nth-child(1){background:#FF5F57} .term-h i:nth-child(2){background:#FEBC2E} .term-h i:nth-child(3){background:#28C840}
 .term-h span{margin-left:10px; color:var(--t-dim); font-size:12px}
-.term-b{padding:18px 18px 20px; min-height:380px; overflow-x:auto; white-space:pre}
+.term-b{padding:18px 18px 20px; min-height:390px; overflow-x:auto; white-space:pre}
 .term-b .l{min-height:1.7em}
 .term-b .cmd::before{content:"❯ "; color:var(--t-green)}
 .term-b .cmd{color:#fff}
@@ -116,245 +149,294 @@ h1 span{display:block}
 .t-act button.pri{background:var(--t-green); color:#06210F; border-color:var(--t-green)}
 .t-act button.pri:hover{background:#7CF0A5}
 .t-act button[disabled]{opacity:.45; cursor:default}
-.hero-right{position:relative; padding-top:178px}
-.badge{position:absolute; right:6px; top:-12px; width:132px; background:#fff; border-radius:14px; padding:8px 8px 10px; box-shadow:0 24px 50px -20px rgba(16,18,22,.4); transform:rotate(4deg); z-index:3; border:1px solid var(--line)}
-.badge::before{content:""; position:absolute; top:-26px; left:50%; width:14px; height:34px; margin-left:-7px; border-radius:4px; background:linear-gradient(var(--blue), var(--blue-ink))}
+.hero-right{position:relative; padding-top:172px}
+.badge{position:absolute; right:10px; top:-8px; width:136px; background:#fff; color:var(--ink); border-radius:14px; padding:8px 8px 10px; box-shadow:0 30px 60px -20px rgba(0,0,0,.6); transform:rotate(4deg); z-index:3}
+.badge::before{content:""; position:absolute; top:-24px; left:50%; width:14px; height:32px; margin-left:-7px; border-radius:4px; background:linear-gradient(var(--lime),#A9D32A)}
 .badge img{border-radius:9px; aspect-ratio:3/4; object-fit:cover; object-position:50% 18%; width:100%}
-.badge strong{display:block; font:600 13px/1.2 var(--sans); margin-top:8px}
+.badge strong{display:block; font:700 13px/1.2 var(--sans); margin-top:8px}
 .badge span{display:block; font:500 10.5px/1.35 var(--mono); color:var(--mute); margin-top:3px}
-.hero-right .note{margin-top:12px}
-.hero .wrap > div, .ws > *, .iv > *{min-width:0}
+.hero-right .note{margin-top:12px; color:#8C939E}
 
-/* ---------- sourced ---------- */
-.stats{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:52px}
-.stat{padding:22px 22px 20px; display:flex; flex-direction:column; gap:6px}
-.stat b{font:400 50px/1 var(--serif); letter-spacing:-.02em}
-.stat p{margin:0; font-size:14px; color:var(--ink2)}
-.stat .chip{align-self:flex-start; margin-top:auto}
-.timeline{margin-top:64px; display:grid; grid-template-columns:220px 1fr; gap:0 40px}
-.timeline h3{font:400 34px/1.05 var(--serif)}
-.tl{border-left:1.5px solid var(--line2); padding-left:30px; display:grid; gap:18px}
-.tl-item{position:relative; padding:22px 24px}
-.tl-item::before{content:""; position:absolute; left:-38px; top:28px; width:13px; height:13px; border-radius:50%; background:var(--paper); border:2px solid var(--ink)}
+/* marquee */
+.marquee{background:var(--lime); color:var(--ink); overflow:hidden; border-block:1px solid #0002}
+.marquee .track{display:flex; width:max-content; animation:slide 48s linear infinite}
+.marquee span{font:700 14px/1 var(--mono); letter-spacing:.02em; padding:16px 0; white-space:nowrap; text-transform:uppercase}
+.marquee span::after{content:"✦"; margin:0 22px; color:var(--blue-ink)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- 01 sourced (PepsiCo) ---------- */
+.stats{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:56px}
+.stat{padding:22px 22px 20px; display:flex; flex-direction:column; gap:6px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:var(--r); transition:transform .4s var(--ease), background .3s}
+.stat:hover{transform:translateY(-4px); background:rgba(255,255,255,.13)}
+.stat b{font:400 56px/1 var(--serif); letter-spacing:-.02em; color:#fff}
+.stat p{margin:0; font-size:14px; color:#DCE4FF}
+.stat .tag{align-self:flex-start; margin-top:auto; font:700 10.5px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; padding:6px 9px; border-radius:999px; background:rgba(255,255,255,.14); color:#fff}
+.stat.hl{background:var(--lime); border-color:var(--lime)} .stat.hl b{color:var(--ink)} .stat.hl p{color:#2A3000} .stat.hl .tag{background:#0B0D1222; color:var(--ink)}
+.cases{margin-top:70px}
+.cases-h{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:16px}
+.cases-h h3{font:400 44px/1 var(--serif); color:#fff}
+.cases-h p{margin:0; color:#DCE4FF; max-width:44ch; font-size:15px}
+.cgrid{margin-top:26px; display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+.case{background:#fff; color:var(--ink); border-radius:var(--r); padding:26px; display:grid; grid-template-columns:auto 1fr; gap:6px 22px; box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+.case .big{grid-row:span 2; font:400 58px/.9 var(--serif); color:var(--blue); min-width:120px}
+.case .big small{display:block; font:700 10.5px/1.3 var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--mute); margin-top:10px}
+.case h4{margin:0; font:700 18px/1.3 var(--sans)}
+.case dl{margin:8px 0 0; display:grid; grid-template-columns:auto 1fr; gap:6px 12px; font-size:14.5px; color:var(--ink2)}
+.case dt{font:700 10.5px/1.9 var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--mute)}
+.case dd{margin:0}
+.keep{margin-top:22px; display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.keep > div{border-radius:var(--r); padding:24px 26px}
+.keep .k{background:var(--ink); color:#fff}
+.keep .d{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.22)}
+.keep h4{margin:0 0 10px; font:400 30px/1 var(--serif); display:flex; align-items:center; gap:10px}
+.keep h4 span{font:700 10.5px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; padding:6px 9px; border-radius:999px; background:var(--lime); color:var(--ink)}
+.keep .d h4 span{background:rgba(255,255,255,.2); color:#fff}
+.keep ul.pts{font-size:14.5px; color:#D5DBE5} .keep ul.pts li::before{background:var(--lime)}
+.keep ul.pts b{color:#fff}
+
+/* path timeline */
+.path{padding:110px 0}
+.timeline{display:grid; grid-template-columns:260px 1fr; gap:0 40px}
+.timeline h3{font:400 46px/1 var(--serif)}
+.tl{border-left:2px solid var(--line2); padding-left:30px; display:grid; gap:16px}
+.tl-item{position:relative; padding:22px 24px; transition:transform .4s var(--ease), box-shadow .4s}
+.tl-item:hover{transform:translateX(4px); box-shadow:0 20px 40px -30px rgba(11,13,18,.35)}
+.tl-item::before{content:""; position:absolute; left:-39px; top:28px; width:14px; height:14px; border-radius:50%; background:var(--paper); border:2px solid var(--ink)}
 .tl-item.now::before{background:var(--blue); border-color:var(--blue); box-shadow:0 0 0 5px var(--blue-soft)}
+.tl-item.pep{border-color:var(--blue); box-shadow:inset 4px 0 0 var(--blue)}
 .tl-top{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 16px; align-items:baseline}
-.tl-top h4{margin:0; font:600 18px/1.3 var(--sans)}
+.tl-top h4{margin:0; font:700 18px/1.3 var(--sans)}
 .tl-top span{font:500 12px/1 var(--mono); color:var(--mute)}
-.tl-org{margin:4px 0 8px; font-size:14px; color:var(--blue-ink); font-weight:600}
+.tl-org{margin:4px 0 8px; font-size:14px; color:var(--blue-ink); font-weight:700}
 .tl-item ul.pts{font-size:15px; color:var(--ink2)}
-.ladder{display:flex; flex-wrap:wrap; gap:6px; margin:4px 0 10px}
 
-/* ---------- screen ---------- */
+/* ---------- 02 screen ---------- */
 .musts{margin-top:48px; display:grid; gap:12px}
-details.must{padding:0; overflow:hidden; transition:border-color .2s}
-details.must[open]{border-color:var(--ink)}
-details.must summary{list-style:none; cursor:pointer; display:grid; grid-template-columns:44px 1fr auto 28px; align-items:center; gap:16px; padding:20px 22px}
+details.must{padding:0; overflow:hidden; transition:border-color .2s, box-shadow .3s}
+details.must:hover{box-shadow:0 18px 40px -30px rgba(11,13,18,.4)}
+details.must[open]{border-color:var(--ink); box-shadow:0 24px 50px -34px rgba(11,13,18,.45)}
+details.must summary{list-style:none; cursor:pointer; display:grid; grid-template-columns:48px 1fr auto 30px; align-items:center; gap:16px; padding:20px 22px}
 details.must summary::-webkit-details-marker{display:none}
-.must .n{font:500 13px/1 var(--mono); color:var(--mute)}
-.must .ask{font:600 18px/1.3 var(--sans)}
+.must .n{font:400 30px/1 var(--serif); color:var(--blue)}
+.must .ask{font:700 18px/1.3 var(--sans)}
 .must .ask small{display:block; font:400 14px/1.45 var(--sans); color:var(--mute); margin-top:4px}
-.must .tw{width:28px; height:28px; border-radius:50%; border:1px solid var(--line2); display:grid; place-items:center; transition:transform .3s var(--ease)}
+.must .tw{width:30px; height:30px; border-radius:50%; background:var(--ink); color:#fff; display:grid; place-items:center; transition:transform .3s var(--ease)}
 .must .tw::before{content:"+"; font:500 18px/1 var(--sans)}
-details.must[open] .tw{transform:rotate(45deg)}
-.must-b{padding:0 22px 22px 82px; display:grid; grid-template-columns:1fr 1fr; gap:24px}
-.must-b h5{margin:0 0 6px; font:600 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
+details.must[open] .tw{transform:rotate(45deg); background:var(--blue)}
+.must-b{padding:0 22px 22px 86px; display:grid; grid-template-columns:1fr 1fr; gap:24px}
+.must-b h5{margin:0 0 6px; font:700 10.5px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
 .must-b ul.pts{font-size:15px; color:var(--ink2)}
-.gaps{margin-top:22px; padding:22px 24px; border:1.5px dashed var(--line2); border-radius:var(--r); display:grid; grid-template-columns:180px 1fr; gap:20px; background:rgba(255,255,255,.4)}
-.gaps h4{margin:0; font:400 28px/1.05 var(--serif)}
-.gaps ul{font-size:15px; color:var(--ink2)}
+.gaps{margin-top:22px; padding:24px 26px; border-radius:var(--r); display:grid; grid-template-columns:200px 1fr; gap:20px; background:var(--ink); color:#fff}
+.gaps h4{margin:0; font:400 32px/1 var(--serif)}
+.gaps ul.pts{font-size:15px; color:#C9CFD8} .gaps ul.pts li::before{background:var(--coral)}
 
-/* ---------- scorecard ---------- */
+/* ---------- 03 scorecard ---------- */
 .sc-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:24px}
 .legend{display:flex; flex-wrap:wrap; gap:8px}
 .sc{margin-top:44px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
-.sc-card{padding:24px; display:flex; flex-direction:column; gap:14px; transition:transform .4s var(--ease), box-shadow .4s var(--ease)}
-.sc-card:hover{transform:translateY(-4px); box-shadow:0 24px 40px -28px rgba(16,18,22,.35)}
+.sc-card{padding:26px; display:flex; flex-direction:column; gap:14px; transition:transform .4s var(--ease), box-shadow .4s var(--ease); position:relative; overflow:hidden}
+.sc-card::before{content:""; position:absolute; inset:0 0 auto 0; height:5px; background:var(--c, var(--blue))}
+.sc-card:hover{transform:translateY(-6px); box-shadow:0 30px 50px -34px rgba(11,13,18,.45)}
 .sc-card .row{display:flex; justify-content:space-between; align-items:center; gap:10px}
-.sc-card h3{font:400 34px/1 var(--serif)}
-.sc-card blockquote{margin:0; font-size:14.5px; color:var(--ink2); border-left:2px solid var(--blue); padding-left:12px; font-style:italic}
-.sc-card h5{margin:4px 0 2px; font:600 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
+.sc-card h3{font:400 38px/1 var(--serif)}
+.sc-card blockquote{margin:0; font-size:14.5px; color:var(--ink2); border-left:2px solid var(--c, var(--blue)); padding-left:12px; font-style:italic}
+.sc-card h5{margin:4px 0 2px; font:700 10.5px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
 .sc-card ul.pts{font-size:14.5px; color:var(--ink2)}
 .sc-card .mine li::before{background:var(--ink)}
 
-/* ---------- work sample ---------- */
-.work{background:var(--ink); color:#EDEFF3}
-.work .stage{color:var(--t-blue)} .work .stage b{background:var(--t-blue); color:var(--ink)}
-.work h2 em{color:var(--t-blue)}
-.work .lede{color:#B9BFC9}
-.work .note{color:#8C939E}
+/* ---------- 04 work sample ---------- */
 .ws{margin-top:44px; display:grid; grid-template-columns:300px 1fr; gap:22px; align-items:start}
+.ws > *{min-width:0}
 .tabs{display:grid; gap:10px}
-.tab{appearance:none; text-align:left; background:#171B22; border:1px solid #262D38; border-radius:14px; color:#D6DAE1; padding:16px 18px; cursor:pointer; transition:border-color .2s, background .2s}
-.tab b{display:block; font:600 15px/1.3 var(--sans); color:#fff}
+.tab{appearance:none; text-align:left; background:var(--night2); border:1px solid var(--nline); border-radius:16px; color:#D6DAE1; padding:16px 18px; cursor:pointer; transition:border-color .2s, background .2s, transform .3s var(--ease)}
+.tab:hover{transform:translateX(3px)}
+.tab b{display:block; font:700 15px/1.3 var(--sans); color:#fff}
 .tab span{display:block; font-size:13.5px; color:#9AA1AC; margin-top:4px}
-.tab code{font:500 12px/1 var(--mono); color:var(--t-green)}
-.tab[aria-selected="true"]{border-color:var(--t-blue); background:#1A2233}
-.split{margin-top:14px; padding:16px 18px; border-radius:14px; border:1px solid #262D38; font-size:13.5px; color:#B9BFC9}
-.split div{display:flex; justify-content:space-between; gap:10px; padding:5px 0; border-bottom:1px dashed #2A313C}
+.tab code{font:600 12px/1 var(--mono); color:var(--t-green)}
+.tab[aria-selected="true"]{border-color:var(--lime); background:#171D12}
+.split{margin-top:14px; padding:16px 18px; border-radius:16px; border:1px solid var(--nline); font-size:13.5px; color:#B9BFC9}
+.split div{display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px dashed #2A313C}
 .split div:last-child{border:0}
-.split strong{color:#fff; font-weight:600}
-.ws .term{box-shadow:none; border-color:#262D38}
-.ws .term-b{min-height:430px}
-.builds{margin-top:70px}
-.builds h3{font:400 40px/1.05 var(--serif); color:#fff}
+.split strong{color:#fff; font-weight:600; text-align:right}
+.ws .term{box-shadow:none}
+.ws .term-b{min-height:440px}
+.builds{margin-top:80px}
+.builds h3{font:400 48px/1 var(--serif); color:#fff}
 .bgrid{margin-top:24px; display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:14px}
-.bcard{background:#171B22; border:1px solid #262D38; border-radius:16px; padding:22px}
-.bcard .chip{background:#22324F; color:#AFC6FF}
-.bcard h4{margin:12px 0 6px; font:600 18px/1.3 var(--sans); color:#fff}
+.bcard{background:var(--night2); border:1px solid var(--nline); border-radius:var(--r); padding:22px; transition:border-color .3s, transform .4s var(--ease)}
+.bcard:hover{border-color:#3A4352; transform:translateY(-4px)}
+.bcard .chip{background:#22324F; color:#B9CCFF}
+.bcard h4{margin:12px 0 6px; font:700 18px/1.3 var(--sans); color:#fff}
 .bcard p{margin:0; font-size:14.5px; color:#B9BFC9}
-.bcard a{color:var(--t-blue)}
-.bcard.big{grid-row:span 2; display:flex; flex-direction:column}
+.bcard a{color:var(--blue-lite)}
+.bcard.big{grid-row:span 2; display:flex; flex-direction:column; background:linear-gradient(160deg,#1C2540,#12151D 60%); border-color:#2C3A62}
 .meter{margin-top:auto; padding-top:18px}
-.meter b{display:block; font:400 54px/1 var(--serif); color:#fff}
+.meter b{display:block; font:400 64px/1 var(--serif); color:var(--lime)}
 .meter span{font:500 12px/1.5 var(--mono); color:#8C939E}
-.mini{display:grid; gap:8px; margin-top:6px}
-.mini li{list-style:none; font-size:14px; color:#C4C9D2}
-.mini li b{color:#fff; font-weight:600}
-.hrx{margin-top:14px; display:grid; grid-template-columns:1fr 280px; gap:22px; background:#171B22; border:1px solid #262D38; border-radius:16px; padding:24px}
+.hrx{margin-top:14px; display:grid; grid-template-columns:1fr 300px; gap:22px; background:var(--night2); border:1px solid var(--nline); border-radius:var(--r); padding:26px}
 .hrx label{display:grid; grid-template-columns:1fr auto; gap:6px 12px; font-size:14px; color:#C4C9D2; margin-bottom:14px}
-.hrx label output{font:600 13px/1 var(--mono); color:#fff}
-.hrx input[type=range]{grid-column:1/-1; width:100%; accent-color:var(--t-blue)}
-.hrx-out{border-left:1px solid #262D38; padding-left:22px; display:flex; flex-direction:column; justify-content:center}
-.hrx-out b{font:400 56px/1 var(--serif); color:#fff}
+.hrx label output{font:700 13px/1 var(--mono); color:#fff}
+.hrx input[type=range]{grid-column:1/-1; width:100%; accent-color:var(--lime)}
+.hrx-out{border-left:1px solid var(--nline); padding-left:22px; display:flex; flex-direction:column; justify-content:center}
+.hrx-out b{font:400 64px/1 var(--serif); color:var(--lime)}
 .hrx-out p{margin:6px 0 0; font-size:14px; color:#B9BFC9}
 
-/* ---------- interview ---------- */
+/* ---------- 05 interview ---------- */
 .iv{margin-top:44px; display:grid; grid-template-columns:1fr 1.15fr; gap:22px; align-items:start}
+.iv > *{min-width:0}
 .qs{display:flex; flex-wrap:wrap; gap:8px}
 .qs button{appearance:none; border:1px solid var(--line2); background:var(--card); border-radius:999px; padding:10px 14px; font:500 14px/1.2 var(--sans); cursor:pointer; text-align:left; transition:all .2s}
-.qs button:hover{border-color:var(--ink)}
-.qs button.used{background:var(--grey-soft); color:var(--mute)}
+.qs button:hover{border-color:var(--ink); background:var(--ink); color:#fff}
+.qs button.used{background:var(--grey-soft); color:var(--mute); border-color:var(--line)}
 .ask-form{display:flex; gap:8px; margin-top:16px}
-.ask-form input{flex:1; min-width:0; border:1px solid var(--line2); border-radius:12px; padding:13px 14px; font:15px var(--sans); background:var(--card)}
+.ask-form input{flex:1; min-width:0; border:1px solid var(--line2); border-radius:14px; padding:13px 14px; font:15px var(--sans); background:var(--card)}
 .ask-form input:focus{outline:2px solid var(--blue); border-color:transparent}
-.chat{padding:0; display:flex; flex-direction:column; height:520px}
-.chat-h{display:flex; align-items:center; gap:10px; padding:14px 18px; border-bottom:1px solid var(--line)}
-.chat-h img{width:34px; height:34px; border-radius:50%; object-fit:cover}
-.chat-h b{font-size:14.5px} .chat-h span{font:500 11.5px/1 var(--mono); color:var(--mute); display:block; margin-top:3px}
+.chat{padding:0; display:flex; flex-direction:column; height:540px; box-shadow:0 30px 60px -40px rgba(11,13,18,.4)}
+.chat-h{display:flex; align-items:center; gap:10px; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--ink); color:#fff; border-radius:var(--r) var(--r) 0 0}
+.chat-h img{width:34px; height:34px; border-radius:50%; object-fit:cover; box-shadow:0 0 0 2px var(--lime)}
+.chat-h b{font-size:14.5px} .chat-h span{font:500 11.5px/1 var(--mono); color:#9AA1AD; display:block; margin-top:3px}
 .log{flex:1; overflow-y:auto; padding:18px; display:flex; flex-direction:column; gap:12px}
-.msg{max-width:88%; padding:12px 14px; border-radius:14px; font-size:15px; line-height:1.55}
-.msg.you{align-self:flex-end; background:var(--ink); color:#fff; border-bottom-right-radius:4px}
+.msg{max-width:88%; padding:12px 14px; border-radius:16px; font-size:15px; line-height:1.55}
+.msg.you{align-self:flex-end; background:var(--blue); color:#fff; border-bottom-right-radius:4px}
 .msg.me{align-self:flex-start; background:var(--paper); border:1px solid var(--line); border-bottom-left-radius:4px}
-.msg.me small{display:block; margin-top:8px; font:500 11px/1.4 var(--mono); color:var(--mute)}
-.refs{margin-top:70px; display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.refs{margin-top:70px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px}
 .refs .card{padding:24px}
-.refs h3{font:400 30px/1.05 var(--serif); margin-bottom:12px}
+.refs h3{font:400 32px/1 var(--serif); margin-bottom:12px}
+.refs ul.pts{color:var(--ink2); font-size:14.5px}
 .edu{display:grid; gap:14px}
 .edu div{border-top:1px solid var(--line); padding-top:12px}
 .edu div:first-child{border:0; padding-top:0}
-.edu b{font-weight:600} .edu span{display:block; font:500 12px/1.5 var(--mono); color:var(--mute)}
+.edu b{font-weight:700} .edu span{display:block; font:500 12px/1.5 var(--mono); color:var(--mute)}
 .edu p{margin:4px 0 0; font-size:14.5px; color:var(--ink2)}
 
-/* ---------- why ---------- */
+
+.writing{margin-top:70px}
+.writing-h{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:16px}
+.writing-h h3{font:400 46px/1 var(--serif)} .writing-h h3 em{font-style:italic; color:var(--blue)}
+.writing-h p{margin:0; max-width:46ch; color:var(--ink2); font-size:15px}
+.posts{margin-top:24px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.post{padding:24px; display:flex; flex-direction:column; gap:10px; transition:transform .4s var(--ease), box-shadow .4s}
+.post:hover{transform:translateY(-4px); box-shadow:0 24px 46px -34px rgba(11,13,18,.45)}
+.post .tagline{font:700 10.5px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--blue-ink)}
+.post h4{margin:0; font:700 17px/1.35 var(--sans)}
+.post p{margin:0; font-size:14.5px; color:var(--ink2)}
+.post blockquote{margin:auto 0 0; padding:12px 14px; border-radius:12px; background:var(--ink); color:#fff; font:400 19px/1.3 var(--serif); font-style:italic}
+@media (max-width:1000px){ .posts{grid-template-columns:1fr} }
+
+/* ---------- 06 why ---------- */
 .biz{margin-top:44px; display:grid; gap:14px}
-.biz-row{display:grid; grid-template-columns:1fr 1fr 1.2fr; gap:0; padding:0; overflow:hidden}
-.biz-row > div{padding:24px}
+.biz-row{display:grid; grid-template-columns:1fr 1fr 1.2fr; padding:0; overflow:hidden; transition:transform .4s var(--ease), box-shadow .4s}
+.biz-row:hover{transform:translateY(-3px); box-shadow:0 24px 46px -34px rgba(11,13,18,.45)}
+.biz-row > div{padding:26px}
 .biz-row > div + div{border-left:1px solid var(--line)}
-.biz-row h3{font:400 34px/1 var(--serif)}
-.biz-row h5{margin:0 0 8px; font:600 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
+.biz-row h3{font:400 40px/1 var(--serif)}
+.biz-row h5{margin:0 0 8px; font:700 10.5px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
 .biz-row p{margin:8px 0 0; font-size:15px; color:var(--ink2)}
-.biz-row .mv{background:var(--blue-soft)}
-.biz-row .mv h5{color:var(--blue-ink)}
-.ctx{display:flex; flex-wrap:wrap; gap:14px 36px; margin-top:30px; padding-top:22px; border-top:1px solid var(--line2)}
-.ctx div b{display:block; font:400 40px/1 var(--serif)}
+.biz-row .mv{background:var(--ink); color:#fff}
+.biz-row .mv h5{color:var(--lime)}
+.biz-row .mv ul.pts{color:#DDE1E8; font-size:15px} .biz-row .mv ul.pts li::before{background:var(--lime)}
+.ctx{display:flex; flex-wrap:wrap; gap:14px 40px; margin-top:30px; padding-top:22px; border-top:1px solid var(--line2)}
+.ctx div b{display:block; font:400 48px/1 var(--serif); color:var(--blue)}
 .ctx div span{font-size:13.5px; color:var(--mute)}
 
-/* ---------- plan ---------- */
-.plan{margin-top:44px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; position:relative}
-.ph{padding:26px; display:flex; flex-direction:column; gap:14px}
-.ph .d{font:400 80px/.8 var(--serif); color:var(--blue)}
-.ph .d small{font:600 12px/1 var(--mono); color:var(--mute); letter-spacing:.06em; text-transform:uppercase; margin-left:6px}
+/* ---------- 07 plan ---------- */
+.plan{margin-top:44px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.ph{padding:28px; display:flex; flex-direction:column; gap:14px; transition:transform .4s var(--ease)}
+.ph:hover{transform:translateY(-5px)}
+.ph:nth-child(2){background:var(--blue); color:#fff; border-color:var(--blue)}
+.ph:nth-child(2) .d{color:var(--lime)} .ph:nth-child(2) blockquote{color:#DCE4FF; border-color:#ffffff55} .ph:nth-child(2) blockquote b{color:#fff} .ph:nth-child(2) ul.pts{color:#fff} .ph:nth-child(2) ul.pts li::before{background:var(--lime)} .ph:nth-child(2) .d small{color:#DCE4FF}
+.ph:nth-child(3){background:var(--ink); color:#fff; border-color:var(--ink)}
+.ph:nth-child(3) .d{color:var(--blue-lite)} .ph:nth-child(3) blockquote{color:#A9B0BC; border-color:#3A4150} .ph:nth-child(3) blockquote b{color:#fff} .ph:nth-child(3) ul.pts{color:#DDE1E8} .ph:nth-child(3) ul.pts li::before{background:var(--lime)} .ph:nth-child(3) .d small{color:#A9B0BC}
+.ph .d{font:400 96px/.8 var(--serif); color:var(--blue)}
+.ph .d small{font:700 12px/1 var(--mono); color:var(--mute); letter-spacing:.06em; text-transform:uppercase; margin-left:6px}
 .ph blockquote{margin:0; font-size:14px; color:var(--mute); border-left:2px solid var(--line2); padding-left:12px}
-.ph blockquote b{color:var(--ink2); font-weight:600; font-style:normal; display:block; font:600 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px}
+.ph blockquote b{color:var(--ink2); display:block; font:700 10.5px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px}
 .ph ul.pts{font-size:15px; color:var(--ink2)}
-.style{margin-top:64px; display:grid; grid-template-columns:260px 1fr; gap:40px}
-.style h3{font:400 38px/1.05 var(--serif)}
+.style{margin-top:70px; display:grid; grid-template-columns:260px 1fr; gap:40px}
+.style h3{font:400 44px/1 var(--serif)}
 .style-list{display:grid; grid-template-columns:1fr 1fr; gap:14px}
-.style-list .card{padding:20px 22px}
-.style-list b{font-weight:600; font-size:16px}
+.style-list .card{padding:22px 24px; transition:transform .4s var(--ease), border-color .3s}
+.style-list .card:hover{transform:translateY(-3px); border-color:var(--ink)}
+.style-list b{font-weight:700; font-size:16.5px}
 .style-list p{margin:6px 0 0; font-size:14.5px; color:var(--ink2)}
 .style-list p.pr{color:var(--mute); font-size:13.5px}
-.style-list p.pr::before{content:"Proof · "; font:600 11px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--green)}
+.style-list p.pr::before{content:"Proof · "; font:700 10.5px/1 var(--mono); letter-spacing:.05em; text-transform:uppercase; color:var(--green)}
 
-/* ---------- offer ---------- */
-.offer{padding:120px 0 40px; text-align:center}
-.offer h2{max-width:none; margin:0 auto; font-size:clamp(54px,9vw,128px)}
-.offer .lede{margin:22px auto 0; text-align:center}
-.decide{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:36px}
-.contact{margin:56px auto 0; max-width:820px; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; text-align:left}
-.contact a{padding:18px 20px; text-decoration:none; display:block; transition:border-color .2s, transform .3s var(--ease)}
-.contact a:hover{border-color:var(--ink); transform:translateY(-3px)}
-.contact span{font:600 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--mute)}
-.contact b{display:block; margin-top:8px; font-weight:600; word-break:break-word}
-footer{padding:60px 0 50px; border-top:1px solid var(--line); margin-top:90px}
-footer .wrap{display:grid; grid-template-columns:1.3fr 1fr; gap:30px; font-size:13.5px; color:var(--mute)}
-footer p{margin:0 0 10px}
-footer a{color:var(--ink2)}
-.loop{display:inline-flex; margin-top:6px}
+/* ---------- 08 offer ---------- */
+.offer{padding:140px 0 120px; text-align:center; overflow:hidden}
+.offer .glow{position:absolute; inset:0; pointer-events:none; background:radial-gradient(700px 400px at 50% 0%, rgba(45,91,255,.45), transparent 70%)}
+.offer .wrap{position:relative; z-index:1}
+.offer h2{max-width:none; margin:0 auto; font-size:clamp(70px,13vw,190px); line-height:.85}
+.offer h2 em{color:var(--lime)}
+.offer .lede{margin:26px auto 0; text-align:center}
+.decide{display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:38px}
+.contact{margin:60px auto 0; max-width:900px; display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; text-align:left}
+.contact a{padding:18px 20px; text-decoration:none; display:block; border-radius:18px; border:1px solid var(--nline); background:var(--night2); transition:border-color .2s, transform .3s var(--ease)}
+.contact a:hover{border-color:var(--lime); transform:translateY(-3px)}
+.contact span{font:700 10.5px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:#8C939E}
+.contact b{display:block; margin-top:8px; font-weight:600; word-break:break-word; color:#fff}
+footer{background:var(--night); color:#8C939E; border-top:1px solid var(--nline); padding:26px 0}
+footer .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; font:500 12.5px/1.4 var(--mono)}
+footer a{color:#fff; text-decoration:none}
+footer a:hover{color:var(--lime)}
 
-/* ---------- toast ---------- */
-.toast{position:fixed; left:50%; bottom:24px; transform:translate(-50%,200%); visibility:hidden; background:var(--ink); color:#fff; font:500 14px/1.4 var(--sans); padding:12px 16px; border-radius:12px; z-index:60; transition:transform .45s var(--ease); max-width:calc(100% - 32px)}
-.toast.on{transform:translate(-50%,0); visibility:visible}
-
-/* ---------- general (no company layer) ---------- */
+/* general + plain + motion */
 .general [data-app]{display:none !important}
-
-/* ---------- plain view ---------- */
 .plain .rv{opacity:1; transform:none; transition:none}
-.plain .hero::before, .plain .hero::after{display:none}
+.plain .marquee .track{animation:none}
 .plain .badge{transform:none}
 .plain .caret{animation:none}
 .plain, .plain *{transition:none !important; scroll-behavior:auto}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv{opacity:1; transform:none; transition:none}
-  .caret{animation:none}
+  .caret, .marquee .track{animation:none}
 }
 
-/* ---------- responsive ---------- */
+/* responsive */
 @media (max-width:1180px){ .status{display:none} }
 @media (max-width:1000px){
-  .hero .wrap{grid-template-columns:1fr; gap:60px}
-  .hero-right .term{margin-right:0}
+  .hero .wrap{grid-template-columns:1fr; gap:56px}
   .stats{grid-template-columns:repeat(2,1fr)}
+  .cgrid, .keep{grid-template-columns:1fr}
   .timeline, .style, .gaps{grid-template-columns:1fr; gap:22px}
   .sc{grid-template-columns:1fr 1fr}
   .ws{grid-template-columns:1fr}
   .tabs{grid-template-columns:repeat(3,1fr)}
   .split{display:none}
   .bgrid{grid-template-columns:1fr 1fr} .bcard.big{grid-column:1/-1; grid-row:auto}
-  .iv, .refs{grid-template-columns:1fr}
+  .iv{grid-template-columns:1fr} .refs{grid-template-columns:1fr}
   .biz-row{grid-template-columns:1fr} .biz-row > div + div{border-left:0; border-top:1px solid var(--line)}
   .plan{grid-template-columns:1fr}
 }
 @media (max-width:680px){
   .wrap{padding:0 18px} .rail ol{padding:0 18px}
-  section{padding:80px 0}
+  section{padding:84px 0}
   .bar .nav-cta{display:none}
   .hero{padding-top:52px}
-  .proofs{grid-template-columns:1fr}
-  .hero-right{padding-top:150px} .badge{width:120px; right:4px}
+  .gcc-m{grid-template-columns:1fr 1fr; gap:14px 12px}
+  .ladder .star{margin-left:0}
+  .hero-right{padding-top:150px} .badge{width:118px; right:4px}
   .term{font-size:11px}
   .term-b{min-height:340px; padding:14px; white-space:pre-wrap; overflow-x:hidden}
-  .stats{grid-template-columns:1fr 1fr; gap:10px} .stat{padding:16px} .stat b{font-size:38px}
-  details.must summary{grid-template-columns:1fr auto; gap:10px; padding:18px}
-  .must .n{display:none} .must .tw{display:none}
+  .stats{gap:10px} .stat{padding:16px} .stat b{font-size:40px}
+  .case{grid-template-columns:1fr; padding:22px} .case .big{grid-row:auto}
+  details.must summary{grid-template-columns:auto 1fr auto; gap:12px; padding:18px}
+  .must .tw{display:none}
   .must-b{grid-template-columns:1fr; padding:0 18px 18px}
   .sc{grid-template-columns:1fr}
   .tabs{grid-template-columns:1fr}
   .bgrid{grid-template-columns:1fr}
-  .hrx{grid-template-columns:1fr} .hrx-out{border-left:0; border-top:1px solid #262D38; padding:18px 0 0}
+  .hrx{grid-template-columns:1fr} .hrx-out{border-left:0; border-top:1px solid var(--nline); padding:18px 0 0}
   .style-list{grid-template-columns:1fr}
-  .contact{grid-template-columns:1fr}
-  footer .wrap{grid-template-columns:1fr}
-  .chat{height:460px}
+  .chat{height:480px}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top" id="top-bar">
+<header class="top">
   <div class="wrap bar">
     <a class="mark" href="#top"><img src="assets/avatar.jpg" alt="">Lalith Thota</a>
     <span class="status" data-app><i></i>Now: PGP, Masters' Union · Applying: People Lead, GrowthX</span>
@@ -380,21 +462,28 @@ footer a{color:var(--ink2)}
 <main id="main">
 
 <!-- ================= HERO ================= -->
-<section class="hero" id="top">
+<section class="hero grain" id="top">
+  <div class="glow"></div><div class="gridlines"></div>
   <div class="wrap">
     <div>
       <span class="kicker" data-app><i></i>Candidate file · People Lead · GrowthX</span>
       <h1><span>Hire fast.</span><span><em>Hold the bar.</em></span></h1>
-      <p class="sub">I've run hiring from sourcing to offer, then three years of people operations at <b class="org">PepsiCo</b>'s Global Capability Centre, at 100% quality. Now I want to build a small team of the best people, AI-first<span data-app>, at <b class="org">GrowthX</b></span>.</p>
-      <ul class="proofs">
-        <li><b>20+ roles</b>closed in 3 months, sourcing → offer</li>
-        <li><b>1,250+ cases</b>in the global promotion and pay review</li>
-        <li><b>1,500+ people</b>served within SLA on SuccessFactors</li>
-        <li><b>1 live app</b>shipped by directing AI through the build</li>
-      </ul>
+      <p class="sub">Nearly three years running people operations at <strong>PepsiCo's Global Capability Centre</strong>, for a global workforce, at 100% quality. Before that, I closed 20+ roles from sourcing to offer. Now I want to build a team of the best people, AI-first<span data-app>, at <strong>GrowthX</strong></span>.</p>
+
+      <div class="gcc rv">
+        <div class="gcc-h"><b>PepsiCo Global Business Services · GCC</b><span>Jul 2023 – May 2026 · Hyderabad</span></div>
+        <div class="ladder"><span>Associate Executive</span><i>→</i><span>Executive</span><i>→</i><span class="now">Senior Executive</span><span class="star">3× Star Performer</span></div>
+        <div class="gcc-m">
+          <div><b>6,210+</b><span>HR transactions at 100% quality</span></div>
+          <div><b>1,250+</b><span>promotion &amp; pay cases, 3 regions</span></div>
+          <div><b>1,500+</b><span>employees served within SLA</span></div>
+          <div><b>5 FTEs</b><span>of capacity freed by a web app</span></div>
+        </div>
+      </div>
+
       <div class="ctas">
-        <a class="btn p" href="#screen">Run the loop on me ↓</a>
-        <a class="btn g" href="#plan">My first year →</a>
+        <a class="btn p" href="#sourced">See the PepsiCo work ↓</a>
+        <a class="btn gd" href="#plan">My first year →</a>
       </div>
     </div>
 
@@ -413,60 +502,99 @@ footer a{color:var(--ink2)}
   </div>
 </section>
 
-<!-- ================= 01 SOURCED ================= -->
-<section id="sourced">
-  <div class="wrap">
+<div class="marquee" aria-hidden="true"><div class="track" id="mq">
+  <span>PepsiCo GCC · Senior Executive</span><span>3× Star Performer</span><span>6,210+ transactions · 100% quality</span><span>1,250+ promotion cases · 3 regions</span><span>5 FTEs freed</span><span>20+ roles closed · sourcing → offer</span><span>Gobble · a paid Mac app</span><span>Masters' Union PGP · HR &amp; Org Strategy</span><span>3rd of 2,900+ · HRAce, IIM Indore</span><span>Strategy × People · a 30-day series</span>
+</div></div>
+
+<!-- ================= 01 SOURCED: PEPSICO ================= -->
+<section id="sourced" class="blue grain">
+  <div class="wrap" style="position:relative; z-index:1">
     <div class="stage rv"><b>01</b> Sourced</div>
-    <h2 class="rv">The profile, in <em>eight numbers.</em></h2>
-    <p class="lede rv">Every figure is from my CV. Most are from <b class="org">PepsiCo Global Business Services</b>, July 2023 to May 2026, and the hiring numbers are from <b class="org">B2 Techsoft</b>.</p>
+    <h2 class="rv">Sourced from <em>PepsiCo's GCC.</em></h2>
+    <p class="lede rv">Every figure on this page is from my CV. Most come from <b class="org">PepsiCo's Global Capability Centre</b> (PepsiCo Global Business Services India), July 2023 to May 2026, where I ran people operations for a global workforce and was promoted twice.</p>
 
     <div class="stats">
-      <div class="card stat rv"><b>20+</b><p>US IT and Finance roles closed in three months, sourcing to offer</p><span class="chip b">Hiring</span></div>
-      <div class="card stat rv"><b>300+</b><p>candidates screened on LinkedIn Recruiter and other channels</p><span class="chip b">Hiring</span></div>
-      <div class="card stat rv"><b>1,250+</b><p>cases in the annual global promotion and pay review, up to C-suite</p><span class="chip g">Performance</span></div>
-      <div class="card stat rv"><b>1,500+</b><p>employees served within SLA on SAP SuccessFactors and ServiceNow</p><span class="chip g">Lifecycle</span></div>
-      <div class="card stat rv"><b>6,210+</b><p>HR transactions across admin, pay and restructuring</p><span class="chip n">Ops volume</span></div>
-      <div class="card stat rv"><b>100%</b><p>quality across those 6,210+ transactions</p><span class="chip n">Accuracy</span></div>
-      <div class="card stat rv"><b>5 FTEs</b><p>of capacity released by turning a manual process into a web app</p><span class="chip a">Built 0 → 1</span></div>
-      <div class="card stat rv"><b>3×</b><p>Star Performer at PepsiCo, promoted twice in under three years</p><span class="chip a">Recognition</span></div>
+      <div class="stat hl rv"><b data-count="6210" data-suf="+">6,210+</b><p>HR transactions across admin, pay and restructuring</p><span class="tag">Ops volume</span></div>
+      <div class="stat rv"><b data-count="100" data-suf="%">100%</b><p>quality across all of those transactions</p><span class="tag">Accuracy</span></div>
+      <div class="stat rv"><b data-count="1250" data-suf="+">1,250+</b><p>cases in the global promotion and pay review, all levels, 3 regions</p><span class="tag">Performance</span></div>
+      <div class="stat rv"><b data-count="1500" data-suf="+">1,500+</b><p>employees served within SLA on SuccessFactors and ServiceNow</p><span class="tag">Lifecycle</span></div>
+      <div class="stat rv"><b data-count="5" data-suf=" FTEs">5 FTEs</b><p>of capacity released by turning a manual process into a web app</p><span class="tag">Built 0 → 1</span></div>
+      <div class="stat rv"><b data-count="62" data-pre="" data-suf=" → 39">62 → 39</b><p>fields in the rebuilt form, with ID auto-fill and a cut-off lock</p><span class="tag">Redesign</span></div>
+      <div class="stat rv"><b data-count="3" data-suf="×">3×</b><p>Star Performer, for delivery and ownership across high-volume cycles</p><span class="tag">Recognition</span></div>
+      <div class="stat hl rv"><b data-count="20" data-suf="+">20+</b><p>roles closed in 3 months at B2 Techsoft, sourcing to offer</p><span class="tag">Hiring</span></div>
     </div>
 
-    <div class="timeline">
-      <div class="rv"><h3>Where you'd have found me.</h3><p class="note" style="margin-top:12px">Newest first.</p></div>
-      <div class="tl">
-        <article class="card tl-item now rv">
-          <div class="tl-top"><h4>PGP, Human Resources &amp; Organization Strategy</h4><span>2026 – 2027 · Gurugram</span></div>
-          <div class="tl-org">Masters' Union</div>
-          <ul class="pts"><li>Manoj Kohli Scholarship. Core Member, Consulting Club.</li><li>3rd of 2,900+ in HRAce, the case competition by IIM Indore.</li><li>Top finalist of 4,150+ in War of Wits at XLRI Jamshedpur.</li></ul>
+    <div class="cases">
+      <div class="cases-h rv"><h3>Four case files from the GCC.</h3><p>Described at a level PepsiCo would be comfortable with. I can walk through my part in each on a call.</p></div>
+      <div class="cgrid">
+        <article class="case rv">
+          <div class="big">5 FTEs<small>Systems · 0 → 1</small></div>
+          <h4>A 62-field spreadsheet, rebuilt as a web app</h4>
+          <dl><dt>Problem</dt><dd>North America people changes came in on a 62-field sheet, keyed in and checked by hand every cycle.</dd><dt>My part</dt><dd>Set the business rules and redesigned the input with IT: 39 fields, ID auto-fill, a cut-off lock, 6 access roles.</dd><dt>Result</dt><dd>Capacity equal to 5 FTEs released, and a ranked automation roadmap.</dd></dl>
         </article>
-        <article class="card tl-item rv">
-          <div class="tl-top"><h4>Senior Executive, People Experience &amp; Operations</h4><span>Jul 2023 – May 2026 · Hyderabad</span></div>
-          <div class="tl-org">PepsiCo Global Business Services India</div>
-          <div class="ladder"><span class="chip n">Associate Executive</span><span class="chip n">Executive</span><span class="chip b">Senior Executive</span></div>
-          <ul class="pts">
-            <li>Ran 1,250+ cases in the global promotion and pay review, up to C-suite.</li>
-            <li>Met HR service SLAs for 1,500+ employees.</li>
-            <li>Rebuilt a 62-field spreadsheet process as a web app: 5 FTEs freed.</li>
-            <li>Redesigned SOPs and mentored new joiners on them.</li>
-            <li>Resolved escalated workforce cases with HRBPs and CoEs globally.</li>
-          </ul>
+        <article class="case rv">
+          <div class="big">100%<small>Analytics · quality</small></div>
+          <h4>6,210+ transactions, zero misses</h4>
+          <dl><dt>Problem</dt><dd>High-volume changes where one wrong entry reaches someone's pay.</dd><dt>My part</dt><dd>Delivered them, then found the errors that kept coming back and fixed the most frequent first.</dd><dt>Result</dt><dd>100% quality across admin, compensation and restructuring.</dd></dl>
         </article>
-        <article class="card tl-item rv">
-          <div class="tl-top"><h4>US IT Recruitment Intern</h4><span>May – Jul 2022 · Hyderabad</span></div>
-          <div class="tl-org">B2 Techsoft</div>
-          <ul class="pts">
-            <li>Closed 20+ US IT and Finance roles in 3 months.</li>
-            <li>Owned hiring from sourcing to offer.</li>
-            <li>Screened 300+ candidates, most critical roles first.</li>
-            <li>Got stalled IT, Healthcare and Finance roles moving again.</li>
-          </ul>
+        <article class="case rv">
+          <div class="big">1,250+<small>Ops · comp cycle</small></div>
+          <h4>The global promotion and pay review</h4>
+          <dl><dt>Problem</dt><dd>A confidential, time-bound cycle every employee judges HR by.</dd><dt>My part</dt><dd>Processed cases across all levels, in 3 regions.</dd><dt>Result</dt><dd>1,250+ cases through the annual cycle.</dd></dl>
         </article>
-        <article class="card tl-item rv">
-          <div class="tl-top"><h4>Sales &amp; Marketing Intern</h4><span>May – Aug 2021 · Hyderabad</span></div>
-          <div class="tl-org">Osmosys Software Solutions</div>
-          <ul class="pts"><li>100+ qualified B2B and B2C prospects from cold calls and SaaS demos.</li><li>Helped win 3–5 enterprise clients through consultative selling.</li></ul>
+        <article class="case rv">
+          <div class="big">SOPs<small>Partnering · resilience</small></div>
+          <h4>Knowledge that outlasts its authors</h4>
+          <dl><dt>Problem</dt><dd>Critical process knowledge sat with a few people.</dd><dt>My part</dt><dd>Redesigned the SOPs and mentored new joiners on them.</dd><dt>Result</dt><dd>Less key-person dependency across the people ops team.</dd></dl>
         </article>
       </div>
+      <div class="keep">
+        <div class="k rv"><h4>What I bring from a GCC <span>Keep</span></h4><ul class="pts">
+          <li><b>Controls that pass an audit.</b> Clean employee data, fixed by compliance risk.</li>
+          <li><b>Cycle discipline.</b> Promotion and pay cycles that close on time.</li>
+          <li><b>Measure, then fix.</b> Effort and error rate before any tool.</li>
+          <li><b>Processes others can run.</b> SOPs that cut key-person risk.</li></ul></div>
+        <div class="d rv"><h4>What I leave behind <span>Drop</span></h4><ul class="pts">
+          <li><b>Waiting for a perfect process.</b> Ship one that works, then improve it.</li>
+          <li><b>Ticket-first thinking.</b> On a team of twenty, walk over and ask.</li>
+          <li><b>Long approval chains.</b> Decide with the founder in the room.</li>
+          <li><b>Tools sized for a giant.</b> Choose for the next fifty hires.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PATH ================= -->
+<section class="path">
+  <div class="wrap timeline">
+    <div class="rv"><h3>The full path.</h3><p class="note" style="margin-top:12px">Newest first.</p></div>
+    <div class="tl">
+      <article class="card tl-item now rv">
+        <div class="tl-top"><h4>PGP, Human Resources &amp; Organization Strategy</h4><span>2026 – 2027 · Gurugram</span></div>
+        <div class="tl-org">Masters' Union · Manoj Kohli Scholarship</div>
+        <ul class="pts"><li>Core modules: People Analytics, Org Design, Talent Management, HR Strategy, in a curriculum built with Aon.</li><li>3rd of 2,900+ in HRAce, IIM Indore's HR case competition.</li><li>Top finalist of 4,150+ in War of Wits, XLRI Jamshedpur.</li></ul>
+      </article>
+      <article class="card tl-item pep rv">
+        <div class="tl-top"><h4>Senior Executive, People Experience &amp; Operations</h4><span>Jul 2023 – May 2026 · Hyderabad</span></div>
+        <div class="tl-org">PepsiCo Global Business Services India · GCC</div>
+        <ul class="pts">
+          <li>People operations for a global workforce, 1,500+ employees within SLA.</li>
+          <li>1,250+ promotion and pay cases, all levels, 3 regions.</li>
+          <li>Audited global employee records, highest compliance risk first.</li>
+          <li>Resolved escalated cases with HRBPs and Centres of Excellence.</li>
+          <li>Built a VBA tracker: every project's status, no chasing.</li>
+        </ul>
+      </article>
+      <article class="card tl-item rv">
+        <div class="tl-top"><h4>US IT Recruitment Intern</h4><span>May – Jul 2022 · Hyderabad</span></div>
+        <div class="tl-org">B2 Techsoft</div>
+        <ul class="pts"><li>Closed 20+ US IT and Finance roles in 3 months, sourcing to offer.</li><li>Screened 300+ candidates, most critical roles first.</li><li>Got stalled IT, Healthcare and Finance roles moving again.</li></ul>
+      </article>
+      <article class="card tl-item rv">
+        <div class="tl-top"><h4>Sales &amp; Marketing Intern</h4><span>May – Aug 2021 · Hyderabad</span></div>
+        <div class="tl-org">Osmosys Software Solutions</div>
+        <ul class="pts"><li>100+ qualified B2B and B2C prospects from cold calls and SaaS demos.</li><li>Helped win 3–5 enterprise clients through consultative selling.</li></ul>
+      </article>
     </div>
   </div>
 </section>
@@ -476,21 +604,21 @@ footer a{color:var(--ink2)}
   <div class="wrap">
     <div class="stage rv"><b>02</b> Screen</div>
     <h2 class="rv">Six must-haves. <em>Checked against the JD.</em></h2>
-    <p class="lede rv"><span data-app>These are the must-haves from <a href="https://careers.growthx.club/people-lead" target="_blank" rel="noopener">GrowthX's People Lead posting</a>, word for word.</span> Open any one for the evidence, and what's still missing.</p>
+    <p class="lede rv"><span data-app>The must-haves from <a href="https://careers.growthx.club/people-lead" target="_blank" rel="noopener">GrowthX's People Lead posting</a>, word for word.</span> Open any one for the evidence.</p>
 
     <div class="musts">
       <details class="card must rv" open>
         <summary><span class="n">01</span><span class="ask">Hiring you can show<small>Run hiring from search to offer, and say how the people did.</small></span><span class="chip g">Shown</span><span class="tw" aria-hidden="true"></span></summary>
         <div class="must-b">
-          <div><h5>Evidence</h5><ul class="pts"><li>Closed 20+ US IT and Finance roles in three months at <b class="org">B2 Techsoft</b>.</li><li>Owned each one from sourcing to offer.</li><li>Screened 300+ candidates, the most critical roles first.</li></ul></div>
+          <div><h5>Evidence</h5><ul class="pts"><li>Closed 20+ US IT and Finance roles in three months at <b class="org">B2 Techsoft</b>.</li><li>Owned each one end to end, from sourcing to offer.</li><li>Screened 300+ candidates, the most critical roles first.</li></ul></div>
           <div><h5>How they did</h5><ul class="pts"><li data-story="bestHire" data-fallback="My best-hire story is in the application form, as you asked: the role, how I found them, how they did."></li></ul></div>
         </div>
       </details>
       <details class="card must rv">
         <summary><span class="n">02</span><span class="ask">Range<small>Beyond hiring: onboarding, engagement, reviews or retention.</small></span><span class="chip g">Shown</span><span class="tw" aria-hidden="true"></span></summary>
         <div class="must-b">
-          <div><h5>Evidence</h5><ul class="pts"><li>1,250+ cases in the global promotion and pay review cycle.</li><li>Employee lifecycle work for 1,500+ people, within SLA.</li><li>Rewrote SOPs and mentored new joiners on them.</li></ul></div>
-          <div><h5>Still to prove</h5><ul class="pts"><li>I've run the processes around engagement and retention, not owned the programmes. That's where I'd learn fastest.</li></ul></div>
+          <div><h5>At PepsiCo's GCC</h5><ul class="pts"><li>1,250+ promotion and pay review cases, all levels, 3 regions.</li><li>Employee lifecycle work for 1,500+ people, within SLA.</li><li>Rewrote SOPs and mentored new joiners on them.</li></ul></div>
+          <div><h5>Also</h5><ul class="pts"><li>Studying People Analytics, Org Design and Talent Management at <b class="org">Masters' Union</b>.</li><li>Ran recruiter engagement and placement drives for 200+ students at <b class="org">ICFAI</b>.</li></ul></div>
         </div>
       </details>
       <details class="card must rv">
@@ -504,20 +632,20 @@ footer a{color:var(--ink2)}
         <summary><span class="n">04</span><span class="ask">Hustle<small>When something stalls, move it forward without being chased.</small></span><span class="chip g">Shown</span><span class="tw" aria-hidden="true"></span></summary>
         <div class="must-b">
           <div><h5>Evidence</h5><ul class="pts"><li>Moved our placement fair off campus to <b class="org">T-Hub</b>, through a personal contact.</li><li>Unstuck stalled IT, Healthcare and Finance roles with recruiters and hiring managers.</li><li>Started a founder and investor events series at <b class="org">ICFAI</b>.</li></ul></div>
-          <div><h5>Also</h5><ul class="pts"><li>₹6.5L+ revenue in the <b class="org">Masters' Union</b> Drop-Shipping Challenge.</li><li>Led placement cell operations for 200+ students.</li><li>A tech YouTube channel in Grade 7: my first income, via AdSense.</li></ul></div>
+          <div><h5>Also</h5><ul class="pts"><li>₹6.5L+ revenue in the <b class="org">Masters' Union</b> Drop-Shipping Challenge: products, vendors, pricing, stock.</li><li>On-ground operations for the Hyderabad Formula E-Prix.</li><li>A tech YouTube channel in Grade 7: my first income, via AdSense.</li></ul></div>
         </div>
       </details>
       <details class="card must rv">
         <summary><span class="n">05</span><span class="ask">AI in your work<small>Use AI tools today. Claude Code and the terminal are a big plus.</small></span><span class="chip g">Shown</span><span class="tw" aria-hidden="true"></span></summary>
         <div class="must-b">
-          <div><h5>Evidence</h5><ul class="pts"><li>Shipped Gobble, a native Mac app, by directing AI through the build.</li><li>Built Power Automate flows and a VBA tracker at <b class="org">PepsiCo</b>.</li><li>This page: built with Claude. I set the concept and chose every claim.</li></ul></div>
+          <div><h5>Evidence</h5><ul class="pts"><li>Launched Gobble, a paid Mac app, by directing AI through the build.</li><li>Built HRX, a calculator for the hours and FTEs a process could save.</li><li>Built Power Automate flows and a VBA tracker at <b class="org">PepsiCo</b>.</li></ul></div>
           <div><h5>Terminal</h5><ul class="pts"><li data-fill="claudeCode" data-fallback="I'd set up my screening, notes and check-in workflows in Claude Code in week one."></li></ul></div>
         </div>
       </details>
       <details class="card must rv">
-        <summary><span class="n">06</span><span class="ask">Practicals<small>3 to 5 years. Bengaluru, in office.</small></span><span class="chip a">Partly</span><span class="tw" aria-hidden="true"></span></summary>
+        <summary><span class="n">06</span><span class="ask">Practicals<small>3 to 5 years. Bengaluru, in office.</small></span><span class="chip a">Confirm</span><span class="tw" aria-hidden="true"></span></summary>
         <div class="must-b">
-          <div><h5>Experience</h5><ul class="pts"><li>About three years full-time in people operations, July 2023 – May 2026.</li><li>Plus a recruiting internship and a sales internship.</li></ul></div>
+          <div><h5>Experience</h5><ul class="pts"><li>Nearly three years at PepsiCo's GCC, July 2023 – May 2026.</li><li>Plus a recruiting internship and a sales internship.</li></ul></div>
           <div><h5>Location</h5><ul class="pts"><li data-fill="location" data-fallback="Based in Hyderabad, studying in Gurugram. Happy to talk about it."></li></ul></div>
         </div>
       </details>
@@ -526,7 +654,6 @@ footer a{color:var(--ink2)}
     <div class="gaps rv" id="gaps">
       <h4>Gaps, said plainly.</h4>
       <ul class="pts">
-        <li>About three years full-time: the low end of your range.</li>
         <li>I haven't owned engagement or retention programmes end to end.</li>
         <li>Hiring for creative roles, like video editors, would be new to me.</li>
       </ul>
@@ -541,46 +668,46 @@ footer a{color:var(--ink2)}
       <div>
         <div class="stage rv"><b>03</b> Scorecard</div>
         <h2 class="rv">Six things you'd <em>hand me.</em></h2>
-        <p class="lede rv">One card per area the role owns. What it asks, what I've done, and what I'd do first.</p>
+        <p class="lede rv">One card per area the role owns: what it asks, what I've done, and what I'd do first.</p>
       </div>
-      <div class="legend rv"><span class="chip g">Done at scale</span><span class="chip b">Done</span><span class="chip a">Partly done</span><span class="chip n">New: I'd build it</span></div>
+      <div class="legend rv"><span class="chip g">At scale</span><span class="chip b">Done</span><span class="chip a">Partly</span><span class="chip n">New: I'd build it</span></div>
     </div>
 
     <div class="sc">
-      <article class="card sc-card rv">
+      <article class="card sc-card rv" style="--c:var(--blue)">
         <div class="row"><h3>Hiring</h3><span class="chip b">Done</span></div>
         <blockquote>"Run every open role end to end… set the bar and hold it, even when a role is urgent."</blockquote>
-        <div><h5>What I've done</h5><ul class="pts"><li>20+ roles closed in 3 months.</li><li>300+ screened, critical roles first.</li></ul></div>
+        <div><h5>What I've done</h5><ul class="pts"><li>20+ roles closed in 3 months, sourcing to offer.</li><li>300+ screened, critical roles first.</li></ul></div>
         <div><h5>What I'd do</h5><ul class="pts mine"><li>A written scorecard before the first post.</li><li>A paid work sample for craft roles.</li><li>One debrief format, so bars compare.</li></ul></div>
       </article>
-      <article class="card sc-card rv">
-        <div class="row"><h3>Recruiting partners</h3><span class="chip a">Partly</span></div>
+      <article class="card sc-card rv" style="--c:var(--violet)">
+        <div class="row"><h3>Recruiting partners</h3><span class="chip b">Done</span></div>
         <blockquote>"Brief them well, and judge them on the people they send."</blockquote>
-        <div><h5>What I've done</h5><ul class="pts"><li>Worked with recruiters and hiring managers to restart stalled roles.</li></ul></div>
-        <div><h5>What I'd do</h5><ul class="pts mine"><li>A one-page brief, built from the scorecard.</li><li>A partner board: sent → interviewed → hired → still here at 90 days.</li></ul></div>
+        <div><h5>What I've done</h5><ul class="pts"><li>Ran recruiter engagement for 200+ students at ICFAI's placement cell.</li><li>Restarted stalled roles with recruiters and hiring managers.</li></ul></div>
+        <div><h5>What I'd do</h5><ul class="pts mine"><li>A one-page brief, built from the scorecard.</li><li>A partner board: sent → hired → still here at 90 days.</li></ul></div>
       </article>
-      <article class="card sc-card rv">
-        <div class="row"><h3>Onboarding</h3><span class="chip b">Done</span></div>
+      <article class="card sc-card rv" style="--c:var(--lime)">
+        <div class="row"><h3>Onboarding</h3><span class="chip g">At scale</span></div>
         <blockquote>"Tools and access on day one… ship something real in their first two weeks."</blockquote>
-        <div><h5>What I've done</h5><ul class="pts"><li>Lifecycle admin for 1,500+ people, within SLA.</li><li>Mentored new joiners on SOPs I rewrote.</li></ul></div>
-        <div><h5>What I'd do</h5><ul class="pts mine"><li>A day-1 checklist with owners and due dates.</li><li>The first ship picked before day one.</li><li>A day-14 check: did they ship?</li></ul></div>
+        <div><h5>What I've done</h5><ul class="pts"><li>Lifecycle work for 1,500+ people at PepsiCo's GCC, within SLA.</li><li>Mentored new joiners on SOPs I rewrote. They learned fastest when every step came with its reason written down.</li></ul></div>
+        <div><h5>What I'd do</h5><ul class="pts mine"><li>A day-1 checklist with owners and dates.</li><li>The first ship picked before day one.</li><li>A day-14 check: did they ship?</li></ul></div>
       </article>
-      <article class="card sc-card rv">
+      <article class="card sc-card rv" style="--c:var(--coral)">
         <div class="row"><h3>Engagement</h3><span class="chip a">Partly</span></div>
         <blockquote>"Know how every person on the team is doing and what they need."</blockquote>
-        <div><h5>What I've done</h5><ul class="pts"><li>Resolved escalated workforce cases with HRBPs and CoEs globally.</li></ul></div>
+        <div><h5>What I've done</h5><ul class="pts"><li>Resolved escalated workforce cases with HRBPs and CoEs globally.</li><li>Read widely on how people and teams make decisions.</li></ul></div>
         <div><h5>What I'd do</h5><ul class="pts mine"><li>A short monthly check-in with everyone.</li><li>AI tidies my notes. I read every one.</li></ul></div>
       </article>
-      <article class="card sc-card rv">
+      <article class="card sc-card rv" style="--c:#F5B544">
         <div class="row"><h3>Retention</h3><span class="chip n">New</span></div>
         <blockquote>"Spot who is drifting before they leave, find the real reason, and fix it."</blockquote>
         <div><h5>Closest habit</h5><ul class="pts"><li>Found repeat errors across 6,210+ cases and fixed the most frequent first.</li></ul></div>
         <div><h5>What I'd do</h5><ul class="pts mine"><li>Drift signals from check-ins and 1:1s.</li><li>A stay conversation before any exit one.</li></ul></div>
       </article>
-      <article class="card sc-card rv">
+      <article class="card sc-card rv" style="--c:var(--green)">
         <div class="row"><h3>Performance</h3><span class="chip g">At scale</span></div>
         <blockquote>"Clear goals for every role, honest reviews, and the hard conversations."</blockquote>
-        <div><h5>What I've done</h5><ul class="pts"><li>Ran 1,250+ cases through the global promotion and pay cycle, on time.</li></ul></div>
+        <div><h5>What I've done</h5><ul class="pts"><li>1,250+ cases in PepsiCo's global promotion and pay cycle, all levels, 3 regions.</li></ul></div>
         <div><h5>What I'd do</h5><ul class="pts mine"><li>Written goals for every role in month one.</li><li>First reviews by day 90.</li></ul></div>
       </article>
     </div>
@@ -588,8 +715,8 @@ footer a{color:var(--ink2)}
 </section>
 
 <!-- ================= 04 WORK SAMPLE ================= -->
-<section id="work" class="work">
-  <div class="wrap">
+<section id="work" class="dark grain">
+  <div class="wrap" style="position:relative; z-index:1">
     <div class="stage rv"><b>04</b> Work sample</div>
     <h2 class="rv">The assignment, <em>before the assignment.</em></h2>
     <p class="lede rv"><span data-app>Your people team works in Claude Code and the terminal.</span> Here is how I'd split the repeat work: AI does the first draft, I make the call. Pick a workflow and run it.</p>
@@ -619,13 +746,13 @@ footer a{color:var(--ink2)}
       <p class="lede rv">I write the brief, direct AI through the build, test it and ship it.</p>
       <div class="bgrid">
         <article class="bcard big rv">
-          <span class="chip">Mac app · v1.1.1 · live</span>
+          <span class="chip">Paid Mac app · v1.1.1 · live</span>
           <h4>Gobble prices your meetings while they run.</h4>
-          <p>A small monster in the menu bar eats coins while a meeting runs. When it ends, you get a receipt. Native Swift, reads the calendar read-only, 7-day trial then $2.99 with licence keys and checkout.</p>
+          <p>A small monster in the menu bar eats coins while a meeting runs. When it ends, you get a receipt. Native Swift, calendar read-only, 7-day trial then $2.99, with licence keys and checkout.</p>
           <p style="margin-top:10px"><a href="https://getgobble.live" target="_blank" rel="noopener">getgobble.live ↗</a></p>
           <div class="meter"><b id="gob">$0.00</b><span>A 6-person sync since you opened this page, at $32.71 an hour each (Gobble's own formula).</span></div>
         </article>
-        <article class="bcard rv"><span class="chip">At work</span><h4>Power Automate and a VBA tracker</h4><p>At PepsiCo: flows that cut manual HR work, and one view of every project's status without chasing.</p></article>
+        <article class="bcard rv"><span class="chip">At PepsiCo</span><h4>Power Automate and a VBA tracker</h4><p>Flows that cut manual HR work, and one view of every project's status without chasing.</p></article>
         <article class="bcard rv"><span class="chip">Org design</span><h4>Org structure map</h4><p>A 31-position manufacturing site across four functions, with a position register and data checks.</p></article>
         <article class="bcard rv"><span class="chip">Tools</span><h4>Refund Sweep · Rights Desk</h4><p>Courier-invoice claims with deadlines; creator-content licences for brands.</p></article>
         <article class="bcard rv"><span class="chip">Prototypes</span><h4>Glow · Cut Score · 3 more</h4><p>A habit tracker, an exam-prep idea that refunds the fee when you pass (<a href="https://github.com/tvslalith02-glitch/cut-score" target="_blank" rel="noopener">code</a>), and landing pages.</p></article>
@@ -633,8 +760,8 @@ footer a{color:var(--ink2)}
 
       <div class="hrx rv">
         <div>
-          <span class="chip" style="background:#22324F;color:#AFC6FF">HRX · my automation ROI calculator</span>
-          <h4 style="margin:12px 0 4px; font:600 18px/1.3 var(--sans); color:#fff">Is this people process worth automating?</h4>
+          <span class="chip" style="background:#2A3313; color:var(--lime)">HRX · my automation ROI calculator</span>
+          <h4 style="margin:12px 0 4px; font:700 18px/1.3 var(--sans); color:#fff">Is this people process worth automating?</h4>
           <p style="margin:0 0 18px; font-size:14.5px; color:#B9BFC9">The sum I used to rank automation work at PepsiCo. The starting values are examples; move them for any process.</p>
           <label>Cases a month<output id="o1">200</output><input id="r1" type="range" min="10" max="1000" step="10" value="200"></label>
           <label>Minutes of manual work per case<output id="o2">6 min</output><input id="r2" type="range" min="1" max="60" step="1" value="6"></label>
@@ -642,7 +769,7 @@ footer a{color:var(--ink2)}
         </div>
         <div class="hrx-out" aria-live="polite">
           <b id="hrxH">120 h</b>
-          <p id="hrxT">a year back. About 0.07 of a person at 1,800 hours.</p>
+          <p id="hrxT">a year back.</p>
           <p id="hrxV" style="color:#fff; font-weight:600; margin-top:12px">Small. Fix the process first.</p>
         </div>
       </div>
@@ -661,8 +788,8 @@ footer a{color:var(--ink2)}
       <div class="rv">
         <div class="qs" id="qs"></div>
         <form class="ask-form" id="askForm">
-          <label for="askIn" class="skip" style="position:absolute">Your question</label>
-          <input id="askIn" placeholder="e.g. Have you hired end to end?" autocomplete="off">
+          <label for="askIn" class="sr">Your question</label>
+          <input id="askIn" placeholder="e.g. What did you do at PepsiCo?" autocomplete="off">
           <button class="btn p" style="padding:13px 18px">Ask</button>
         </form>
       </div>
@@ -674,24 +801,43 @@ footer a{color:var(--ink2)}
 
     <div class="refs">
       <div class="card rv">
-        <h3>References &amp; recognition</h3>
-        <ul class="pts" style="color:var(--ink2); font-size:15px">
+        <h3>Recognition</h3>
+        <ul class="pts">
           <li>3× Star Performer, <b class="org">PepsiCo</b>.</li>
-          <li>3rd of 2,900+, HRAce case competition, <b class="org">IIM Indore</b>.</li>
-          <li>Top finalist of 4,150+, War of Wits, <b class="org">XLRI Jamshedpur</b>, 2026.</li>
+          <li>3rd of 2,900+, HRAce, <b class="org">IIM Indore</b>.</li>
+          <li>Top finalist of 4,150+, War of Wits, <b class="org">XLRI Jamshedpur</b>.</li>
           <li>Manoj Kohli Scholarship, <b class="org">Masters' Union</b>.</li>
           <li>Six Sigma Yellow Belt. Management Consulting, Coursera.</li>
-          <li>On-ground operations, Hyderabad Formula E-Prix. Volunteer, Global Rescue Group, 1+ year.</li>
+          <li>GRE 319, about the 92nd percentile.</li>
         </ul>
       </div>
       <div class="card rv">
         <h3>Education</h3>
         <div class="edu">
-          <div><b>Masters' Union</b><span>2026 – 2027 · Gurugram</span><p>PGP in Human Resources &amp; Organization Strategy.</p></div>
-          <div><b>ICFAI Business School</b><span>2020 – 2023 · Hyderabad · CGPA 8.15 / 10</span><p>BBA, including Technology in HR Management.</p></div>
-          <div><b>FIITJEE World School</b><span>2018 – 2020 · Hyderabad</span><p>Class XII on a 100% merit scholarship. GRE 319.</p></div>
+          <div><b>Masters' Union</b><span>2026 – 2027 · Gurugram</span><p>PGP, HR &amp; Organization Strategy.</p></div>
+          <div><b>ICFAI Business School</b><span>2020 – 2023 · CGPA 8.15 / 10</span><p>BBA, incl. Technology in HR Management.</p></div>
+          <div><b>FIITJEE World School</b><span>2018 – 2020 · Hyderabad</span><p>Class XII on a 100% merit scholarship.</p></div>
         </div>
       </div>
+      <div class="card rv">
+        <h3>Off the clock</h3>
+        <ul class="pts">
+          <li>Read psychology and behavioural science, mostly on how teams decide.</li>
+          <li>Volunteer, Global Rescue Group, 1+ year: food and essentials drives.</li>
+          <li>Ran on-ground ops for the Hyderabad Formula E-Prix.</li>
+          <li>Led ICFAI's placement cell for 200+ students.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="writing">
+      <div class="writing-h rv"><h3>I think out loud: <em>Strategy × People.</em></h3><p>A 30-day LinkedIn series: one business framework a day, tested on a real company, always with the people question it raises.</p></div>
+      <div class="posts">
+        <article class="card post rv"><span class="tagline">On onboarding · GCC</span><h4>The GCC that trains best will beat the GCC that hires best.</h4><p>As AI takes the repeat work freshers learned on, the ladder needs new rungs: AI-output review, a mentor per three or four, and a day-90 skills check.</p><blockquote>"People learned fastest when every step came with its reason written down."</blockquote></article>
+        <article class="card post rv"><span class="tagline">Day 3 · Ulrich on Walmart</span><h4>Ask five people what an HRBP does. Get five answers.</h4><p>Ulrich's four HR jobs, tested on Walmart: the people plan, the basics, listening, and change. Then the question I'd ask from inside its HR team.</p><blockquote>"What changed after that survey?"</blockquote></article>
+        <article class="card post rv"><span class="tagline">Day 6 · VRIO on Costco</span><h4>Costco's model is no secret. Why is it so hard to copy?</h4><p>Barney's VRIO, run on Costco's membership model, ends on the one letter HR owns: whether the company is organised to use its edge.</p><blockquote>"A rival can build a warehouse. A team that stays takes years."</blockquote></article>
+      </div>
+      <p class="note rv" style="margin-top:14px"><a href="https://www.linkedin.com/in/lalith-thota-a8b609216/recent-activity/all/" target="_blank" rel="noopener">Read the series on LinkedIn ↗</a></p>
     </div>
   </div>
 </section>
@@ -726,7 +872,6 @@ footer a{color:var(--ink2)}
       <div><b>600</b><span>in-person events last year</span></div>
       <div><b>17</b><span>cities</span></div>
     </div>
-    <p class="note rv" style="margin-top:16px">Read from GrowthX's careers page and growthx.club in December 2026. Happy to be corrected from the inside.</p>
   </div>
 </section>
 
@@ -735,7 +880,7 @@ footer a{color:var(--ink2)}
   <div class="wrap">
     <div class="stage rv"><b>07</b> First year</div>
     <h2 class="rv">Your success lines. <em>My plan for each.</em></h2>
-    <p class="lede rv"><span data-app>The grey quotes are GrowthX's own success lines.</span> A draft written from outside: the first month exists to correct it.</p>
+    <p class="lede rv"><span data-app>The quotes are GrowthX's own success lines.</span> A draft written from outside: the first month exists to correct it.</p>
 
     <div class="plan">
       <article class="card ph rv">
@@ -771,9 +916,9 @@ footer a{color:var(--ink2)}
     <div class="style">
       <h3 class="rv">How I'd work with the founders.</h3>
       <div class="style-list">
-        <div class="card rv"><b>AI drafts. I decide.</b><p>Nothing about a person goes out unread.</p><p class="pr">Gobble and this page, shipped by directing AI.</p></div>
+        <div class="card rv"><b>AI drafts. I decide.</b><p>Nothing about a person goes out unread.</p><p class="pr">Gobble and HRX, shipped by directing AI.</p></div>
         <div class="card rv"><b>Measure before I automate.</b><p>Hours and error rates first, then the tool.</p><p class="pr">Ranked PepsiCo's automation roadmap by effort and error rate.</p></div>
-        <div class="card rv"><b>Build processes others can run.</b><p>If I'm out, hiring doesn't stop.</p><p class="pr">Rewrote SOPs and cut key-person dependency.</p></div>
+        <div class="card rv"><b>Build processes others can run.</b><p>If I'm out, hiring doesn't stop.</p><p class="pr">Rewrote SOPs at the GCC and cut key-person dependency.</p></div>
         <div class="card rv"><b>Move stalled things.</b><p>Without being chased.</p><p class="pr">Restarted stalled roles; moved a placement fair to T-Hub.</p></div>
       </div>
     </div>
@@ -781,39 +926,28 @@ footer a{color:var(--ink2)}
 </section>
 
 <!-- ================= 08 OFFER ================= -->
-<section class="offer" id="offer">
+<section class="offer dark grain" id="offer">
+  <div class="glow"></div>
   <div class="wrap">
     <div class="stage rv"><b>08</b> Offer</div>
     <h2 class="rv">Your <em>call.</em></h2>
     <p class="lede rv">The draft says advance. A person makes the call. If that's you, I'd love the short assignment.</p>
     <div class="decide rv">
-      <a class="btn p" href="mailto:tvslalith02@gmail.com?subject=People%20Lead%20at%20GrowthX">Advance: email me</a>
-      <a class="btn g" href="https://www.linkedin.com/in/thota-lalith-a8b609216/" target="_blank" rel="noopener">Check my LinkedIn first</a>
+      <a class="btn l" href="mailto:tvslalith02@gmail.com?subject=People%20Lead%20at%20GrowthX">Advance: email me →</a>
+      <a class="btn gd" href="https://www.linkedin.com/in/lalith-thota-a8b609216/" target="_blank" rel="noopener">Check my LinkedIn first</a>
     </div>
     <div class="contact">
-      <a class="card rv" href="mailto:tvslalith02@gmail.com"><span>Personal email</span><b>tvslalith02@gmail.com</b></a>
-      <a class="card rv" href="mailto:lalith.thota2027@mastersunion.org"><span>College email</span><b>lalith.thota2027@mastersunion.org</b></a>
-      <a class="card rv" href="https://www.linkedin.com/in/thota-lalith-a8b609216/" target="_blank" rel="noopener"><span>LinkedIn</span><b>thota-lalith ↗</b></a>
+      <a class="rv" href="mailto:tvslalith02@gmail.com"><span>Personal email</span><b>tvslalith02@gmail.com</b></a>
+      <a class="rv" href="mailto:lalith.thota2027@mastersunion.org"><span>College email</span><b>lalith.thota2027@mastersunion.org</b></a>
+      <a class="rv" href="https://www.linkedin.com/in/lalith-thota-a8b609216/" target="_blank" rel="noopener"><span>LinkedIn</span><b>lalith-thota ↗</b></a>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div>
-      <p>An independent candidate page by Lalith Thota. Not affiliated with or endorsed by GrowthX or PepsiCo; names belong to their owners.</p>
-      <p>Figures are from my CV. Facts about GrowthX are from its careers page and growthx.club. The terminal sessions are scripted, with sample data.</p>
-      <a class="pill loop" href="#top">↑ Back to the start of the loop</a>
-    </div>
-    <div>
-      <p><b style="color:var(--ink)">How I built this.</b> I wrote the concept and chose every claim; Claude wrote the code under my direction. One HTML file, no framework, no tracking.</p>
-      <p>The idea: a People Lead's job is the hiring loop, so this page runs that loop on me.</p>
-    </div>
-  </div>
+  <div class="wrap"><span>Lalith Thota · 2026</span><a href="#top">↑ Back to the start of the loop</a></div>
 </footer>
-
-<div class="toast" id="toast" role="status"></div>
 
 <script src="application.js"></script>
 <script>
@@ -826,39 +960,30 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const isPlain = () => document.documentElement.classList.contains('plain');
 const instant = () => reduce || isPlain();
 
-/* ---------- plain view (session only) ---------- */
+/* marquee: duplicate once for a seamless loop */
+const mq = document.getElementById('mq'); mq.innerHTML += mq.innerHTML;
+
+/* plain view (session only) */
 const plainBtn = document.getElementById('plainBtn');
 function setPlain(on){
   document.documentElement.classList.toggle('plain', on);
   plainBtn.setAttribute('aria-pressed', on);
   plainBtn.textContent = on ? 'Full view' : 'Plain view';
   try{ sessionStorage.setItem('plain', on ? '1' : '0'); }catch(e){}
-  if (on) { document.querySelectorAll('.rv').forEach(e => e.classList.add('in')); finishAll(); }
+  if (on){ document.querySelectorAll('.rv').forEach(e => e.classList.add('in')); finishAll(); countAll(); }
 }
 plainBtn.addEventListener('click', () => setPlain(!isPlain()));
-try{ if (sessionStorage.getItem('plain') === '1') setPlain(true); }catch(e){}
 
-/* ---------- config fills ---------- */
-document.querySelectorAll('[data-story]').forEach(el => {
-  const v = (APP.stories || {})[el.dataset.story];
-  el.textContent = v || el.dataset.fallback;
-});
-document.querySelectorAll('[data-fill]').forEach(el => {
-  const v = APP[el.dataset.fill];
-  el.textContent = v || el.dataset.fallback;
-});
+/* config fills */
+document.querySelectorAll('[data-story]').forEach(el => { el.textContent = (APP.stories || {})[el.dataset.story] || el.dataset.fallback; });
+document.querySelectorAll('[data-fill]').forEach(el => { el.textContent = APP[el.dataset.fill] || el.dataset.fallback; });
 if (APP.showGaps === false) document.getElementById('gaps').remove();
 
-/* ---------- toast ---------- */
-const toastEl = document.getElementById('toast'); let tt;
-function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove('on'), 2600); }
-
-/* ---------- terminal engine ---------- */
+/* terminal engine */
 const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const runs = [];
 function run(box, lines, done){
-  const token = {stop:false, finish:false};
-  runs.push(token);
+  const token = {stop:false, finish:false}; runs.push(token);
   box.innerHTML = '';
   const caret = document.createElement('span'); caret.className = 'caret';
   const sleep = ms => new Promise(r => setTimeout(r, (token.finish || instant()) ? 0 : ms));
@@ -889,7 +1014,6 @@ function run(box, lines, done){
   return token;
 }
 function finishAll(){ runs.forEach(t => t.finish = true); }
-
 function actions(box, end, btns){
   const wrap = document.createElement('div'); wrap.className = 't-act';
   btns.forEach(b => {
@@ -904,33 +1028,29 @@ function actions(box, end, btns){
   });
   box.insertBefore(wrap, end);
 }
-
 const P = (a, n) => a.padEnd(n, ' ');
 const row = (mark, cls, a, b) => ({h:`<span class="${cls}">${mark}</span> ${esc(P(a, 21))}<span class="dim">${esc(b)}</span>`});
 
-/* hero session */
 const heroLines = [
   {k:'cmd', s:'claude "screen Lalith Thota for People Lead"'},
   {k:'dim', s:'  reading CV, portfolio, getgobble.live … done', d:300},
   {k:'', s:''},
   {k:'hd', s:'  Must-haves from the JD'},
   row('  ✓','ok','Hiring you can show','20+ roles, sourcing → offer'),
-  row('  ✓','ok','Range','1,250+ promotion & pay cases'),
+  row('  ✓','ok','Range','PepsiCo GCC: 1,250+ promo cases'),
   row('  ✓','ok','Hustle','moved a placement fair to T-Hub'),
-  row('  ✓','ok','AI in your work','ships apps by directing AI'),
-  row('  ~','warn','Practicals','~3 yrs full-time: low end of 3–5'),
+  row('  ✓','ok','AI in your work','a paid Mac app, built with AI'),
+  row('  ~','warn','Practicals','~3 yrs PepsiCo GCC · confirm BLR'),
   row('  ?','q','Ambition for talent','ask for both stories in round 1'),
   {k:'', s:''},
   {h:'  <span class="em">Draft: advance to interview.</span>', d:220},
   {k:'dim', s:'  AI wrote the draft. A person makes the call.'}
 ];
-const heroBox = document.getElementById('heroTerm');
-run(heroBox, heroLines, (box, end) => actions(box, end, [
-  {t:'Advance', pri:true, r:'Advanced. Starting the loop.', go:'#screen'},
-  {t:'Hold: show me the evidence', r:'Fair. Evidence first.', go:'#sourced'}
+run(document.getElementById('heroTerm'), heroLines, (box, end) => actions(box, end, [
+  {t:'Advance', pri:true, r:'Advanced. Starting the loop.', go:'#sourced'},
+  {t:'Hold: show me the evidence', r:'Fair. Evidence first.', go:'#screen'}
 ]));
 
-/* work-sample sessions */
 const WS = {
   screen: {title:'~/people · screen', lines:[
     {k:'cmd', s:'claude "screen 4 applicants: Video Editor, vs scorecard.md"'},
@@ -987,26 +1107,20 @@ const WS = {
 };
 const wsBox = document.getElementById('wsTerm'), wsTitle = document.getElementById('wsTitle');
 let wsTok = null, wsStarted = false;
-function startWS(key){
-  if (wsTok) wsTok.stop = true;
-  const w = WS[key]; wsTitle.textContent = w.title;
-  wsTok = run(wsBox, w.lines, (box, end) => actions(box, end, w.btns));
-}
+function startWS(key){ if (wsTok) wsTok.stop = true; const w = WS[key]; wsTitle.textContent = w.title; wsTok = run(wsBox, w.lines, (box, end) => actions(box, end, w.btns)); }
 const tabs = [...document.querySelectorAll('.tab')];
-tabs.forEach(t => t.addEventListener('click', () => {
-  tabs.forEach(x => x.setAttribute('aria-selected', x === t)); wsStarted = true; startWS(t.dataset.w);
-}));
+tabs.forEach(t => t.addEventListener('click', () => { tabs.forEach(x => x.setAttribute('aria-selected', x === t)); wsStarted = true; startWS(t.dataset.w); }));
 tabs.forEach((t, i) => t.addEventListener('keydown', e => {
-  if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+  if (!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key)) return;
   e.preventDefault(); const n = tabs[(i + (e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); n.click();
 }));
 new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting && !wsStarted){ wsStarted = true; startWS('screen'); o.disconnect(); } }), {threshold:.35}).observe(wsBox);
 
-/* ---------- Gobble meter ---------- */
+/* Gobble meter */
 const t0 = performance.now(), gob = document.getElementById('gob');
 setInterval(() => { const h = (performance.now() - t0) / 3.6e6; gob.textContent = '$' + (h * 6 * 32.71).toFixed(2); }, 250);
 
-/* ---------- HRX ---------- */
+/* HRX */
 const r1 = document.getElementById('r1'), r2 = document.getElementById('r2'), r3 = document.getElementById('r3');
 function hrx(){
   const c = +r1.value, m = +r2.value, s = +r3.value;
@@ -1020,46 +1134,42 @@ function hrx(){
 }
 [r1, r2, r3].forEach(r => r.addEventListener('input', hrx)); hrx();
 
-/* ---------- interview ---------- */
+/* interview */
 const S = APP.stories || {};
 const QA = [
+  {q:'What did you do at PepsiCo?', k:['pepsico','pepsi','gcc','capability','gbs','global business'],
+   a:'Nearly three years in people operations at PepsiCo\'s Global Capability Centre in Hyderabad, serving a global workforce. I delivered 6,210+ HR transactions at 100% quality, processed 1,250+ cases in the annual promotion and pay review across all levels in 3 regions, and met SLAs for 1,500+ employees. I also rebuilt a manual North America process as a web app, which freed capacity equal to 5 FTEs. Promoted twice, and a 3× Star Performer.'},
   {q:'Have you run hiring end to end?', k:['hire','hiring','recruit','end to end','sourcing','offer','closed','roles'],
    a:'Yes. At B2 Techsoft I owned US IT and Finance hiring from sourcing to offer and closed 20+ roles in three months. I screened 300+ candidates on LinkedIn Recruiter and other channels, working the most critical roles first, and got stalled IT, Healthcare and Finance roles moving again with recruiters and hiring managers.'},
   {q:'Tell me about your best hire.', k:['best hire','best','proud','how did they do','how they did'],
    a: S.bestHire || 'That one is in my application form, as GrowthX asked: the role, how I found them and how they did. Happy to go deeper on a call.'},
   {q:'What\'s the biggest people process you\'ve run?', k:['biggest','largest','scale','cycle','promotion','pay','review','performance','comp'],
-   a:'The annual global promotion and pay review at PepsiCo Global Business Services: 1,250+ cases, including C-suite and executive leadership. Confidential, time-bound, and every employee judges HR by it. It closed on time.'},
+   a:'The annual global promotion and pay review at PepsiCo\'s GCC: 1,250+ cases, across all levels, in 3 regions. Confidential, time-bound, and every employee judges HR by it.'},
   {q:'How do you use AI in your work?', k:['ai','claude','terminal','automation','automate','tools','gpt','llm'],
-   a:'Every day. I write the brief, direct AI through the build, test the result and ship it. Gobble, a native Mac app that prices meetings while they run, is live at getgobble.live with licences and checkout. At PepsiCo I built Power Automate flows and a VBA tracker to cut manual HR work. This page was built with Claude.' + (APP.claudeCode ? ' ' + APP.claudeCode : '')},
+   a:'Every day. I write the brief, direct AI through the build, test the result and ship it. Gobble, a Mac app that prices meetings while they run, sells at $2.99 after a 7-day trial. HRX shows the hours and FTEs an HR process could save. At PepsiCo I built Power Automate flows and a VBA tracker to cut manual HR work.' + (APP.claudeCode ? ' ' + APP.claudeCode : '')},
   {q:'Have you built a process from zero?', k:['zero','0 to 1','0→1','build','built','process','spreadsheet','web app'],
-   a:'Yes. A North America people process ran on a 62-field spreadsheet, checked by hand every pay period. I set the business rules and redesigned it with the IT build team: 39 fields, details that fill in from the employee ID, a cut-off lock and 6 access roles. It released capacity equal to 5 FTEs.'},
+   a:'Yes. A North America people process ran on a 62-field spreadsheet, checked by hand every cycle. I set the business rules and redesigned it with the IT build team: 39 fields, details that fill in from the employee ID, a cut-off lock and 6 access roles. It released capacity equal to 5 FTEs.'},
   {q:'How would you onboard a new joiner here?', k:['onboard','onboarding','new joiner','day one','day 1','first week'],
    a:'Tools and access tested the Friday before. On day one, a "what good looks like" note written from the role\'s scorecard, a buddy and time with the founders. And a first ship picked before they join, so by day 14 I can ask one question: did they ship?'},
-  {q:'What are your gaps?', k:['gap','gaps','weak','weakness','missing','experience','years','junior'], gap:true,
-   a:'Three, said plainly. I have about three years full-time, the low end of your range. I\'ve run the processes around engagement and retention but haven\'t owned those programmes. And hiring for creative roles like video editors would be new; I\'d lean on paid work samples and the Media lead\'s eye.'},
+  {q:'What do you write about?', k:['write','writing','linkedin','posts','series','strategy'],
+   a:'I\'m running a 30-day LinkedIn series, Strategy × People: one business framework a day, tested on a real company, ending with the people question it raises. Ulrich\'s four HR jobs on Walmart, VRIO on Costco, Porter\'s Five Forces on Zepto. And a post on why the GCC that trains freshers best will beat the one that hires best.'},
+  {q:'What are your gaps?', k:['gap','gaps','weak','weakness','missing'], gap:true,
+   a:'Two, said plainly. I\'ve run the processes around engagement and retention, but haven\'t owned those programmes end to end. And hiring for creative roles like video editors would be new; I\'d lean on paid work samples and the Media lead\'s eye.'},
   {q:'Why GrowthX?', k:['why growthx','why you','why us','growthx','why this','motivation'], app:true,
-   a:'Because on a team of about twenty, every hire changes what the whole team can do. I\'ve seen people work at global scale; I want the version where each decision shows. And your people team already works the way I like to: AI drafts, a person decides.'}
+   a:'Because on a team of about twenty, every hire changes what the whole team can do. I\'ve run people operations at PepsiCo\'s scale; I want the version where each decision shows. And your people team already works the way I like to: AI drafts, a person decides.'}
 ].filter(x => !(x.gap && APP.showGaps === false) && !(x.app && document.documentElement.classList.contains('general')));
 
 const qs = document.getElementById('qs'), log = document.getElementById('log');
-function say(cls, text, small){
-  const m = document.createElement('div'); m.className = 'msg ' + cls; m.textContent = text;
-  if (small){ const s = document.createElement('small'); s.textContent = small; m.appendChild(s); }
-  log.appendChild(m); log.scrollTop = log.scrollHeight;
-}
+function say(cls, text){ const m = document.createElement('div'); m.className = 'msg ' + cls; m.textContent = text; log.appendChild(m); log.scrollTop = log.scrollHeight; }
 let queue = Promise.resolve();
 function answer(item, asked){
   queue = queue.then(() => new Promise(done => {
     say('you', asked || item.q);
     const typing = document.createElement('div'); typing.className = 'msg me'; typing.textContent = '…'; log.appendChild(typing); log.scrollTop = log.scrollHeight;
-    setTimeout(() => { typing.remove(); say('me', item.a, item.k ? null : 'No prepared answer matched'); done(); }, instant() ? 0 : 550);
+    setTimeout(() => { typing.remove(); say('me', item.a); done(); }, instant() ? 0 : 550);
   }));
 }
-QA.forEach(item => {
-  const b = document.createElement('button'); b.textContent = item.q;
-  b.addEventListener('click', () => { b.classList.add('used'); answer(item); });
-  qs.appendChild(b);
-});
+QA.forEach(item => { const b = document.createElement('button'); b.textContent = item.q; b.addEventListener('click', () => { b.classList.add('used'); answer(item); }); qs.appendChild(b); });
 say('me', 'Hi, I\'m Lalith. Ask me anything you\'d ask in round one. If I haven\'t written an answer, I\'ll say so.');
 document.getElementById('askForm').addEventListener('submit', e => {
   e.preventDefault(); const inp = document.getElementById('askIn'); const q = inp.value.trim(); if (!q) return; inp.value = '';
@@ -1068,11 +1178,25 @@ document.getElementById('askForm').addEventListener('submit', e => {
   answer(best || {a:'I haven\'t written an answer for that one, and I won\'t guess. Ask me on a call, or email tvslalith02@gmail.com.'}, q);
 });
 
-/* ---------- reveal ---------- */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = ((i % 4) * 60) + 'ms'; io.observe(el); });
+/* count-up numbers */
+const fmt = n => n.toLocaleString('en-US');
+function countUp(el){
+  if (el.dataset.done) return; el.dataset.done = 1;
+  const to = +el.dataset.count, suf = el.dataset.suf || '';
+  if (instant()){ el.textContent = fmt(to) + suf; return; }
+  const t0 = performance.now(), dur = 1300;
+  const step = t => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(Math.round(to * e)) + suf; if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function countAll(){ document.querySelectorAll('[data-count]').forEach(countUp); }
 
-/* ---------- rail: active stage + progress (layout measured once, on resize) ---------- */
+/* reveal */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); e.target.querySelectorAll('[data-count]').forEach(countUp); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = ((i % 4) * 70) + 'ms'; io.observe(el); });
+
+try{ if (sessionStorage.getItem('plain') === '1') setPlain(true); }catch(e){}
+
+/* rail: active stage + progress (layout measured once, on resize) */
 const links = [...document.querySelectorAll('.rail a')].filter(a => a.offsetParent !== null);
 const prog = document.getElementById('prog');
 let tops = [], docH = 1, lastY = -1, lastIdx = -2;
